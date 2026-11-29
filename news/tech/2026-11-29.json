@@ -1,0 +1,331 @@
+{
+  "category": "tech",
+  "board": "기술 뉴스",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T12:43:37+09:00",
+  "first_generated_at": "2026-11-29T12:43:37+09:00",
+  "items": [
+    {
+      "id": "8fe9f9b479f00c54",
+      "title_ko": "쿼리 언어로서의 Lua",
+      "summary_ko": "Lua를 데이터 질의 언어로 활용하는 방식을 다룬 글",
+      "url": "https://remy.wang/blog/lua-ql.html",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-29T09:09:06+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50683565",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-29T09:09:06+09:00"
+    },
+    {
+      "id": "7397092a54fc8831",
+      "title_ko": "Show HN: Peat, Postgres 18·19 기반 Neon 서버리스 Postgres 포크",
+      "summary_ko": "최신 PostgreSQL 19 추종, Kubernetes 오퍼레이터 포함",
+      "url": "https://github.com/Zabaca/peat",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-29T07:39:20+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50682897",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-29T07:39:20+09:00"
+    },
+    {
+      "id": "7e44fa4e8d4d5015",
+      "title_ko": "PocketBase, GitHub에서 자체 호스팅으로 이전",
+      "summary_ko": "저장소를 개인 사이트로 옮기고 GitHub 미러는 운영하지 않기로 함",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-29T07:12:15+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50682659",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "769684afcfbd2271",
+          "title_ko": "PocketBase가 GitHub를 떠남",
+          "url": "https://news.hada.io/topic?id=38039",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-11-29T07:12:15+09:00"
+    },
+    {
+      "id": "862b503ec34e5908",
+      "title_ko": "Show HN: Venndetta, 실제 데이터 기반 일일 벤 다이어그램 퍼즐",
+      "summary_ko": "Pew·Gallup 등 출처 통계에 맞춰 벤 다이어그램을 끄는 게임, 매일 4개 출제",
+      "url": "https://trost.co/venndetta/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-29T06:47:13+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50682432",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-29T06:47:13+09:00"
+    },
+    {
+      "id": "7249d1ef88e7de92",
+      "title_ko": "Show HN: Archive95, 초기 웹을 보존하는 독립 아카이브",
+      "summary_ko": "CD-ROM·브라우저 캐시 등에서 복원한 초기 웹 페이지 약 27만 건 보존",
+      "url": "https://archive95.net/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-29T06:17:51+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50682132",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-29T06:17:51+09:00"
+    },
+    {
+      "id": "a8ab4d23dc626fd2",
+      "title_ko": "Werner Vogels의 2027년 이후 기술 전망",
+      "summary_ko": "로보틱스·우주·바이오·AI가 수렴해 혁신기를 연다는 향후 10년 예측",
+      "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-29T05:47:38+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50681878",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-29T05:47:38+09:00"
+    },
+    {
+      "id": "b48e4b0df7f3aa26",
+      "title_ko": "Show HN: SFO 공항의 작은 실시간 복제 모형",
+      "summary_ko": "브라우저에서 실시간 항공기, 관제 통신, AirTrain, BART 등을 구현",
+      "url": "https://tinysfo.com/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-29T05:19:37+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50681616",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "46dcbf1e9f56b19b",
+          "title_ko": "Show HN: SFO 공항의 작은 실시간 복제 모형을 만들었습니다",
+          "url": "https://news.hada.io/topic?id=38026",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-11-29T05:19:37+09:00"
+    },
+    {
+      "id": "a13d283d3b40fd3e",
+      "title_ko": "Gmail \"Send as\", 2027년 1월 종료",
+      "summary_ko": "외부 주소 발신 중단, Cloudflare Email Routing 대안 4가지 안내",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-29T05:07:37+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50681509",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "aa9815c4a4ef876f",
+          "title_ko": "Gmail의 외부 주소 ‘다른 주소로 메일 보내기’, 2027년 1월 종료",
+          "url": "https://news.hada.io/topic?id=38023",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-11-29T05:07:37+09:00"
+    },
+    {
+      "id": "4acaca93fa1c7939",
+      "title_ko": "Show HN: Pippin – 어느 기기에서든 에이전트에 메시지 전송",
+      "summary_ko": "방을 만들고 QR 코드로 연결하는 무료 종단간 암호화 메시징, 계정 불필요",
+      "url": "https://pippin.chat",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-29T03:17:58+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50680411",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-29T03:17:58+09:00"
+    },
+    {
+      "id": "1d21ac61bcaab777",
+      "title_ko": "Computer Disease",
+      "summary_ko": "컴퓨터 질병이라는 제목의 글로, 발췌 정보 없음",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-29T02:12:25+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50679708",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-29T02:12:25+09:00"
+    },
+    {
+      "id": "d90d40d5d001825a",
+      "title_ko": "1984 Hosting 서비스 복구 중",
+      "summary_ko": "아이슬란드 호스팅 업체 1984 Hosting이 서비스를 다시 가동하는 중",
+      "url": "https://1984.hosting/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-29T02:11:34+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50679698",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-29T02:11:34+09:00"
+    },
+    {
+      "id": "09df04752000b6de",
+      "title_ko": "Google, Android 개발자 주소를 곧 공개 예정",
+      "summary_ko": "유럽 법률 준수를 위해 개발자 신원 정보를 전 세계에 게시, 비판 직면",
+      "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-28T23:23:44+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50678026",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "dcf0e93a365297d8",
+          "title_ko": "Google, 곧 Android 개발자 주소를 전 세계에 공개",
+          "url": "https://news.hada.io/topic?id=38020",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-11-28T23:23:44+09:00"
+    },
+    {
+      "id": "be5385e90aa34956",
+      "title_ko": "Emacs를 넘어: 실행 중 Clojure로 재프로그래밍하는 네이티브 앱",
+      "summary_ko": "사람이나 AI가 실행 중에 Clojure로 수정할 수 있는 네이티브 앱 소개",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-28T23:09:39+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50677861",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-28T23:09:39+09:00"
+    },
+    {
+      "id": "6e6e4817f77eb4d0",
+      "title_ko": "IBM MVS 3.8 커뮤니티 에디션 (52년 된 OS)",
+      "summary_ko": "MVS 3.8j 시스템 생성(sysgen)을 자동화하는 GitHub 프로젝트",
+      "url": "https://github.com/MVS-sysgen/sysgen",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-28T22:17:39+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50677302",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-28T22:17:39+09:00"
+    },
+    {
+      "id": "54d38d6c8ac10d81",
+      "title_ko": "Show HN: Luciole Mono – 가독성을 고려해 설계한 터미널 폰트",
+      "summary_ko": "저시력 독자용 Luciole 기반 고정폭 폰트, Atkinson 대안",
+      "url": "https://scriptor-pro.github.io/luciole-mono/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-28T21:50:15+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50677091",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "30b5c0f6d2228333",
+          "title_ko": "Show HN: Luciole Mono - 가독성을 고려해 설계한 터미널 글꼴",
+          "url": "https://news.hada.io/topic?id=38018",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-11-28T21:50:15+09:00"
+    },
+    {
+      "id": "6e1690b6807c26e8",
+      "title_ko": "Audible, 구매한 오디오북의 다운로드 옵션 제거",
+      "summary_ko": "미국 웹 직접 다운로드 삭제, Cloud Player·AudibleSync 안내",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-28T20:51:27+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50676723",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "c8c9bb0e1c5e963d",
+          "title_ko": "Audible, 구매한 오디오북 다운로드 옵션 제거",
+          "url": "https://news.hada.io/topic?id=38008",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-11-28T20:51:27+09:00"
+    },
+    {
+      "id": "40975f4ac52fbdd4",
+      "title_ko": "FastLanes: 차세대 파일 포맷 [pdf]",
+      "summary_ko": "FastLanes라는 차세대 파일 포맷을 다룬 PDF 문서",
+      "url": "https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-28T15:14:21+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50675195",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-28T15:14:21+09:00"
+    },
+    {
+      "id": "db84930c65baab83",
+      "title_ko": "국내 FDE 지도 2026: FDE는 무슨 일을 할까",
+      "summary_ko": "팔란티어 공고 분석과 함께 올해 FDE 채용 국내 기업 122곳 지도 정리",
+      "url": "https://yozm.wishket.com/magazine/detail/4031",
+      "source": "yozm",
+      "source_name": "요즘IT",
+      "published_at": "2026-11-12T09:00:17+09:00",
+      "discussion_url": null,
+      "reminder": true,
+      "first_posted_at": "2026-11-13T12:57:15+09:00",
+      "related": [],
+      "ref_time": "2026-11-28T15:00:07+09:00"
+    },
+    {
+      "id": "c3a8b50ae7dfc251",
+      "title_ko": "Knuth: 오류 보고 일시 중단",
+      "summary_ko": "Knuth가 오류 보고 접수를 한시적으로 중단한다는 공지",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-28T12:49:21+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50674452",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-28T12:49:21+09:00"
+    },
+    {
+      "id": "2f5f59e1256d790e",
+      "title_ko": "Civet: 타입은 더 많이, 타이핑은 더 적게 하는 TypeScript 상위집합",
+      "summary_ko": "DanielXMoore가 GitHub에서 개발하는 TypeScript 상위 언어",
+      "url": "https://github.com/DanielXMoore/Civet",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-28T09:12:12+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50672992",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-28T09:12:12+09:00"
+    }
+  ]
+}
