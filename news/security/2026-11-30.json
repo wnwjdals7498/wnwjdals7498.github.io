@@ -1,0 +1,324 @@
+{
+  "category": "security",
+  "board": "보안 뉴스",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T12:30:09+09:00",
+  "first_generated_at": "2026-11-30T12:30:09+09:00",
+  "items": [
+    {
+      "id": "6767ad3415784f47",
+      "title_ko": "일본 기업, AI 사이버 공격 급증에 비상…인구당 공격 건수 미국 추월",
+      "summary_ko": "10월 신고 사고 193건, 전월 대비 138% 증가·6월의 4배 이상",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217933",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "published_at": "2026-11-30T12:28:36+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-30T12:28:36+09:00"
+    },
+    {
+      "id": "92e221f899bc5eb5",
+      "title_ko": "드위치, '2026 ACDC'서 AI 개인정보 보호 솔루션 소개",
+      "summary_ko": "12월 1~2일 행사서 영상 비식별화 PIANO v2.0 등 2종 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217926",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "published_at": "2026-11-30T11:22:42+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-30T11:22:42+09:00"
+    },
+    {
+      "id": "710f2f8b49bdd83b",
+      "title_ko": "에프에스네트웍스, 국정원 보안기능확인서 25개 제품 확보",
+      "summary_ko": "IP카메라·영상감시장치 7개 제품 추가, 기존 18개에서 확대",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147620",
+      "source": "boannews",
+      "source_name": "보안뉴스",
+      "published_at": "2026-11-30T11:20:00+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-30T11:20:00+09:00"
+    },
+    {
+      "id": "4e0f6fe004cb5ea5",
+      "title_ko": "ZKTeco, 디자인·안전성 강화한 보급형 플랩 게이트 ‘Saturn-S1000’ 출시",
+      "summary_ko": "단일 레인 S1000과 이중 레인 S1200 구성, 통행 폭 650~900㎜",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147618",
+      "source": "boannews",
+      "source_name": "보안뉴스",
+      "published_at": "2026-11-30T10:55:00+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-30T10:55:00+09:00"
+    },
+    {
+      "id": "0880cbbacffc443e",
+      "title_ko": "SK쉴더스·법무법인 동인, 개인정보·기술 유출 대응 맞손",
+      "summary_ko": "개인정보 침해·영업비밀 유출 공동 대응 위한 업무협약 체결",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300658",
+      "source": "datanet",
+      "source_name": "데이터넷",
+      "published_at": "2026-11-30T09:51:41+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-30T09:51:41+09:00"
+    },
+    {
+      "id": "6b05237da0074b52",
+      "title_ko": "AI 연구소가 RSA-2048을 깼다는 소문",
+      "summary_ko": "암호학자들 \"돌파구 확인된 바 없고 금융 시스템은 안전\", 소문은 미검증",
+      "url": "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-30T09:04:36+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50693910",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-30T09:04:36+09:00"
+    },
+    {
+      "id": "595ecc5724d43250",
+      "title_ko": "양자내성암호 도입 현황",
+      "summary_ko": "양자 컴퓨팅 위협에 대비한 양자내성암호의 도입 동향 소개",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-30T08:31:48+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50693569",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-30T08:31:48+09:00"
+    },
+    {
+      "id": "8f5bc50ea2706b55",
+      "title_ko": "ICE, 이민자 체포에 Flock 카메라 활용 급증",
+      "summary_ko": "이민 당국이 Flock 감시망 접근에 간단한 우회 방법 활용",
+      "url": "https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-30T07:06:00+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50692780",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-30T07:06:00+09:00"
+    },
+    {
+      "id": "1af241637b31e81c",
+      "title_ko": "MIT 암호학 워크숍, \"Anthropic 결과 이해\" 패널 개최",
+      "summary_ko": "zkpstandard의 latticefrontier GitHub 저장소 관련 자료",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-30T06:46:02+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50692564",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "a0a9fefca556124a",
+          "title_ko": "MIT 암호학 워크숍에서 ‘Anthropic 결과 이해하기’ 패널이 열림",
+          "url": "https://news.hada.io/topic?id=38087",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-11-30T06:46:02+09:00"
+    },
+    {
+      "id": "9aca07642cc43ae0",
+      "title_ko": "공개 접근 가능한 데이터베이스에서 약 20억 건의 인증 정보 노출",
+      "summary_ko": "인포스틸러 로그에 쿠키·세션 토큰 포함, 소유자와 수집 목적 불명",
+      "url": "https://news.hada.io/topic?id=38083",
+      "source": "geeknews",
+      "source_name": "GeekNews",
+      "published_at": "2026-11-30T06:32:40+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-30T06:32:40+09:00"
+    },
+    {
+      "id": "f85e2047fdfb6fdb",
+      "title_ko": "Anthropic, 이론적 암호해독 분야에서 큰 진전 이뤄",
+      "summary_ko": "MIT CSAIL 비공개 워크숍서 11월 17일 결과 발표",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-30T04:54:02+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50691466",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "257c1ab4dca193f6",
+          "title_ko": "Anthropic, 이론적 암호해독에서 중대한 돌파구 달성",
+          "url": "https://news.hada.io/topic?id=38088",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-11-30T04:54:02+09:00"
+    },
+    {
+      "id": "b4134d6490379e5e",
+      "title_ko": "1유로 이메일 받은편지함을 판매할 수 없는 이유",
+      "summary_ko": "Magic Pages용 유럽산 이메일 개발, NIS2로 25개국 등록 필요",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-30T03:35:02+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50690685",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "ced7a0e415dd5089",
+          "title_ko": "내가 월 1유로짜리 이메일 사서함을 팔 수 없는 이유",
+          "url": "https://news.hada.io/topic?id=38081",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-11-30T03:35:02+09:00"
+    },
+    {
+      "id": "cdbe3076906c74ed",
+      "title_ko": "공개 접근 가능한 데이터베이스에서 약 20억 건의 인증 정보 노출",
+      "summary_ko": "연구원 Jeremiah Fowler 발견, 비밀번호·세션 토큰·쿠키 포함",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-30T02:26:09+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50690043",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-30T02:26:09+09:00"
+    },
+    {
+      "id": "abb9f28457f67533",
+      "title_ko": "TrojanMaxxing: 가중치 공간 프로그래밍으로 VLM 백도어 원샷 삽입",
+      "summary_ko": "LLM 에이전트가 모델 가중치를 직접 수정해 VLM에 백도어 삽입",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-30T02:12:02+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50689903",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "d6d336f0eb3942e2",
+          "title_ko": "TrojanMaxxing: 가중치 공간 프로그래밍으로 VLM 백도어를 한 번에 주입하기",
+          "url": "https://news.hada.io/topic?id=38078",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-11-30T02:12:02+09:00"
+    },
+    {
+      "id": "7b158b128cd6a53c",
+      "title_ko": "Cryptography Incident Review Group - 암호 분석의 진전을 검토하고 대응을 돕는 암호학자 그룹",
+      "summary_ko": "암호 해독 시 공개 방법과 영향 당사자 소통, 복원력 계획 자문",
+      "url": "https://news.hada.io/topic?id=38065",
+      "source": "geeknews",
+      "source_name": "GeekNews",
+      "published_at": "2026-11-29T23:42:59+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-29T23:42:59+09:00"
+    },
+    {
+      "id": "0829d1a275d8ece2",
+      "title_ko": "가족이 공유하는 2단계 인증 코드를 마련해야 한다",
+      "summary_ko": "가족 간 같은 TOTP 코드를 공유해 사칭 문자·전화 사기 차단 제안",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-29T22:02:00+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50687538",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "15da7e196dec8e55",
+          "title_ko": "가족끼리 공유하는 2단계 인증 코드를 마련해야 하는 이유",
+          "url": "https://news.hada.io/topic?id=38070",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-11-29T22:02:00+09:00"
+    },
+    {
+      "id": "0380561ed845c6f4",
+      "title_ko": "WordPress 사이트 절반 이상이 2027년 1월까지 공식 지원이 끝나는 PHP를 사용 중",
+      "summary_ko": "현재 31%가 지원 종료 PHP, 8.2 종료 후 53%로 확대 전망",
+      "url": "https://news.hada.io/topic?id=38053",
+      "source": "geeknews",
+      "source_name": "GeekNews",
+      "published_at": "2026-11-29T18:38:38+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-29T18:38:38+09:00"
+    },
+    {
+      "id": "6d859339b158cafc",
+      "title_ko": "Upload2Shell 취약점 (CVE-2026-125396)",
+      "summary_ko": "Upload2Shell로 명명된 CVE-2026-125396 취약점 공개",
+      "url": "https://pwn.ai/upload2shell",
+      "source": "hn-security",
+      "source_name": "Hacker News 보안",
+      "published_at": "2026-11-22T03:29:29+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50592097",
+      "reminder": true,
+      "first_posted_at": "2026-11-22T12:40:40+09:00",
+      "related": [],
+      "ref_time": "2026-11-29T12:43:37+09:00"
+    },
+    {
+      "id": "4cb2fb025b2b820f",
+      "title_ko": "GPGME 관련 GnuPG 보안 권고",
+      "summary_ko": "GnuPG 프로젝트, GPGME 관련 보안 권고 게시",
+      "url": "https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000517.html",
+      "source": "hn-security",
+      "source_name": "Hacker News 보안",
+      "published_at": "2026-11-21T17:32:58+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50587208",
+      "reminder": true,
+      "first_posted_at": "2026-11-22T12:40:40+09:00",
+      "related": [],
+      "ref_time": "2026-11-29T12:43:37+09:00"
+    },
+    {
+      "id": "b48672509ceb7d04",
+      "title_ko": "암호 사고 검토 그룹(Cryptography Incident Review Group)",
+      "summary_ko": "암호학자 모임 CIRG, 암호해독 분야 진전 검토와 대응 지원 목표",
+      "url": "https://cirg.org/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-11-29T10:10:45+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50683945",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-29T10:10:45+09:00"
+    }
+  ]
+}
