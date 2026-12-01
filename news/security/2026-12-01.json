@@ -1,0 +1,323 @@
+{
+  "category": "security",
+  "board": "보안 뉴스",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T12:30:10+09:00",
+  "first_generated_at": "2026-12-01T12:30:10+09:00",
+  "items": [
+    {
+      "id": "4e1b44913d6989e1",
+      "title_ko": "오픈AI, 내부 암호 해독 연구 중단 지시...미공개 모델 활용 제한",
+      "summary_ko": "첸 CRO, 암호 무력화 가능 수학 문제에 자사 AI 사용 중단 지시",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217979",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "published_at": "2026-12-01T12:03:02+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-01T12:03:02+09:00"
+    },
+    {
+      "id": "1f99715a3dc1de04",
+      "title_ko": "정수 격자와 모듈 격자를 위한 은하급 준다항 시간 Quantum Algorithms [pdf]",
+      "summary_ko": "격자 기반 문제를 겨냥한 준다항 시간 양자 알고리즘 논문",
+      "url": "https://news.hada.io/topic?id=38174",
+      "source": "geeknews",
+      "source_name": "GeekNews",
+      "published_at": "2026-12-01T11:36:49+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-01T11:36:49+09:00"
+    },
+    {
+      "id": "6b46e29ed134ed91",
+      "title_ko": "아이티센피엔에스, ‘암호 민첩성’ 중심 통합 암호보안 사업 강화",
+      "summary_ko": "앤트로픽 PQC 공격 연구 이후 암호 신속 교체 체계 사업 확대",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300725",
+      "source": "datanet",
+      "source_name": "데이터넷",
+      "published_at": "2026-12-01T11:30:10+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-01T11:30:10+09:00"
+    },
+    {
+      "id": "f0b342be31090e32",
+      "title_ko": "AI 에이전트 시대, 사람 밖으로 번진 공격 표면... ‘비인간 신원(NHI)’ 통제가 답이다",
+      "summary_ko": "한국기업보안협의회 라운드테이블서 비인간 신원 대응 전략 논의",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147665",
+      "source": "boannews",
+      "source_name": "보안뉴스",
+      "published_at": "2026-12-01T11:20:00+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-01T11:20:00+09:00"
+    },
+    {
+      "id": "574202805501e3a1",
+      "title_ko": "지란지교소프트, 오피스키퍼 보안세미나... 2027 전략 공유",
+      "summary_ko": "KT·KISA·토스페이먼츠 연사 참여, 2027 위협·규제 대응 공유",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147666",
+      "source": "boannews",
+      "source_name": "보안뉴스",
+      "published_at": "2026-12-01T11:15:00+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-01T11:15:00+09:00"
+    },
+    {
+      "id": "44110513ca83182e",
+      "title_ko": "KISIA, 아세안 국가와 가상자산 탈취 대응 논의",
+      "summary_ko": "한-아세안협력기금 지원 사업으로 국회 간담회 개최, 국제공조 논의",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147660",
+      "source": "boannews",
+      "source_name": "보안뉴스",
+      "published_at": "2026-12-01T10:40:00+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-01T10:40:00+09:00"
+    },
+    {
+      "id": "c0009012f62c8f12",
+      "title_ko": "안랩, ‘AI 플러스’ 제품군 출시…차세대 보안 사업 본격화",
+      "summary_ko": "AI 플러스 섹옵스·엔드포인트 2종 선보이며 AI 전환 가속",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300719",
+      "source": "datanet",
+      "source_name": "데이터넷",
+      "published_at": "2026-12-01T10:29:44+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "d9e1b21060dc995b",
+          "title_ko": "안랩, AI 간판제품 ‘안랩 AI 플러스’ 출시... “3년간 AI 분야 1000억원 투자",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147661",
+          "source_name": "보안뉴스"
+        },
+        {
+          "id": "cff715d6cf087515",
+          "title_ko": "AI 보안 솔루션 '안랩 AI 플러스' 출시...AI가 위협 분석·대응",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217967",
+          "source_name": "AI타임스"
+        }
+      ],
+      "ref_time": "2026-12-01T10:29:44+09:00"
+    },
+    {
+      "id": "3c4589246731ab9b",
+      "title_ko": "위드네트웍스, AI 시대 위한 자산·취약점 관리 전략 제시",
+      "summary_ko": "Shadow API 탐색과 CTEM 제시한 전자책 무료 배포",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300713",
+      "source": "datanet",
+      "source_name": "데이터넷",
+      "published_at": "2026-12-01T09:56:32+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-01T09:56:32+09:00"
+    },
+    {
+      "id": "286642928af2cdd8",
+      "title_ko": "엔키화이트햇, 선제 보안 플랫폼 ‘오펜’으로 SW대상 대통령상",
+      "summary_ko": "공격자보다 먼저 취약점을 검증하는 상시 보안 방식 인정",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147655",
+      "source": "boannews",
+      "source_name": "보안뉴스",
+      "published_at": "2026-12-01T09:53:41+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-01T09:53:41+09:00"
+    },
+    {
+      "id": "2c79251ea9bf30a9",
+      "title_ko": "Anthropic의 격자 암호 연구 결과에 대한 CIRG의 초기 평가",
+      "summary_ko": "ML-KEM·ML-DSA 적용 시 기존 공격보다 연산량 훨씬 많다고 평가",
+      "url": "https://news.hada.io/topic?id=38160",
+      "source": "geeknews",
+      "source_name": "GeekNews",
+      "published_at": "2026-12-01T09:32:03+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-01T09:32:03+09:00"
+    },
+    {
+      "id": "35be78f378a5e6e0",
+      "title_ko": "Anthropic 격자 암호 연구 결과에 대한 CIRG 초기 평가",
+      "summary_ko": "독립 암호학자 그룹 CIRG, Anthropic 격자 암호 연구 입장 발표",
+      "url": "https://cirg.org/statements/1/?dedupe=",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-01T07:55:32+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50707834",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-01T07:55:32+09:00"
+    },
+    {
+      "id": "a69174c512596d77",
+      "title_ko": "앤트로픽, 양자내성암호 취약점 발견...전문가 \"당장 위협은 없어\"",
+      "summary_ko": "WSJ, 논문 초록 입수 보도... 일부 PQC 예상보다 취약",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217961",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "published_at": "2026-12-01T07:44:50+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "51aaba4a7125ef39",
+          "title_ko": "엑스게이트, 앤트로픽 ‘CVP’ 참여... 신규 보안 취약점 발굴",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147653",
+          "source_name": "보안뉴스"
+        }
+      ],
+      "ref_time": "2026-12-01T07:44:50+09:00"
+    },
+    {
+      "id": "05c0878cf3c2c4ac",
+      "title_ko": "Artex, 직접 해킹하라: ARTEX에서 RCE를 얻은 방법",
+      "summary_ko": "ARTEX를 자기 자신에게 겨눠 패널 원격 코드 실행 확보",
+      "url": "https://baldur.dk/blog/artex-go-hack-yourself/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-01T02:30:06+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50702913",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-01T02:30:06+09:00"
+    },
+    {
+      "id": "74bd35bb1a96fcd8",
+      "title_ko": "미국 공공부문 사이버 방어자, GovCloud의 Mythos로 취약점 탐색 가능",
+      "summary_ko": "GovCloud에서 Mythos 이용해 공공 사이버 방어 인력이 취약점 탐지",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-01T00:52:05+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50701430",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-01T00:52:05+09:00"
+    },
+    {
+      "id": "3e59e53d4d7103c0",
+      "title_ko": "Verified Garbage: 실험적인 형식 검증 암호화 라이브러리",
+      "summary_ko": "어셈블리 구현을 Lean 명세로 정확성·상수 시간 실행 검증",
+      "url": "https://news.hada.io/topic?id=38121",
+      "source": "geeknews",
+      "source_name": "GeekNews",
+      "published_at": "2026-11-30T19:02:27+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-30T19:02:27+09:00"
+    },
+    {
+      "id": "d3dc326c4e3f20a1",
+      "title_ko": "GL.iNet 보안 공지 2026-11-20",
+      "summary_ko": "GL.iNet이 2026년 11월 20일자 보안 공지 게시",
+      "url": "https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20",
+      "source": "hn-security",
+      "source_name": "Hacker News 보안",
+      "published_at": "2026-11-23T08:06:37+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50604988",
+      "reminder": true,
+      "first_posted_at": "2026-11-23T12:47:36+09:00",
+      "related": [],
+      "ref_time": "2026-11-30T18:00:09+09:00"
+    },
+    {
+      "id": "5cc0b3bf0f56557a",
+      "title_ko": "AI 공급망 보안: 카나리 토큰이 찾아낸 것",
+      "summary_ko": "AI 프롬프트 200만 건에 카나리 토큰 심어 제공사 침해 3건 확인",
+      "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
+      "source": "hn-security",
+      "source_name": "Hacker News 보안",
+      "published_at": "2026-11-22T14:11:43+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50596511",
+      "reminder": true,
+      "first_posted_at": "2026-11-23T12:47:36+09:00",
+      "related": [],
+      "ref_time": "2026-11-30T18:00:09+09:00"
+    },
+    {
+      "id": "53c93a9854fb470c",
+      "title_ko": "Android 악성코드, 은행 182곳 노리고 AI로 자산가 선별",
+      "summary_ko": "Godfather Tech, 56개국 은행 182곳·암호화폐 플랫폼 38곳 사칭",
+      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+      "source": "thehackernews",
+      "source_name": "The Hacker News",
+      "published_at": "2026-11-30T17:51:11+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "084cf59f8c0b0852",
+          "title_ko": "한국어판까지 갖춘 안드로이드 해킹 도구 발견... AI로 ‘부자’ 골라 공격하는 기능까지",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147654",
+          "source_name": "보안뉴스"
+        }
+      ],
+      "ref_time": "2026-11-30T17:51:11+09:00"
+    },
+    {
+      "id": "c518f4565e417af1",
+      "title_ko": "엔키화이트햇 최종 공모가 1만6500원 확정... 경쟁률 933.57대 1",
+      "summary_ko": "공모금액 280억5000만원, 기관 98.4%가 밴드 상단 이상 제시",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147643",
+      "source": "boannews",
+      "source_name": "보안뉴스",
+      "published_at": "2026-11-30T16:32:28+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "d96fd134379ff93b",
+          "title_ko": "엔키화이트햇, 12월 11일 코스닥 상장",
+          "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300694",
+          "source_name": "데이터넷"
+        }
+      ],
+      "ref_time": "2026-11-30T16:32:28+09:00"
+    },
+    {
+      "id": "16b0c8693acce7f2",
+      "title_ko": "양자내성 암호화 도입 현황",
+      "summary_ko": "Cloudflare Radar, HTTPS 트래픽·원본 서버 기준 도입률 공개",
+      "url": "https://news.hada.io/topic?id=38104",
+      "source": "geeknews",
+      "source_name": "GeekNews",
+      "published_at": "2026-11-30T12:31:16+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-11-30T12:31:16+09:00"
+    }
+  ]
+}
