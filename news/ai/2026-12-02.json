@@ -1,0 +1,344 @@
+{
+  "category": "ai",
+  "board": "AI 뉴스",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T12:52:46+09:00",
+  "first_generated_at": "2026-12-02T12:52:46+09:00",
+  "items": [
+    {
+      "id": "6ae4f7bec3586912",
+      "title_ko": "저장소, 새 공식 Heretic 커뮤니티가 관리",
+      "summary_ko": "학습 없이 언어 모델의 검열 제거·아첨 감소 등을 수행하는 도구",
+      "url": "https://github.com/Vinay-Umrethe/heretic",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-02T11:30:49+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50724245",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-02T11:30:49+09:00"
+    },
+    {
+      "id": "8b6b82f76dc9d661",
+      "title_ko": "코드 기반 AI 일러스트가 이미지 모델 결과물보다 유용",
+      "summary_ko": "2026년 하반기 LLM의 시각 추론·디자인 능력 향상을 활용한 코드 기반 일러스트",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-02T10:56:11+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50724017",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-02T10:56:11+09:00"
+    },
+    {
+      "id": "5275c82aad4f6e23",
+      "title_ko": "Caveling-2-Mini (Inkling-2-Mini 후속 학습·파인튜닝 모델)",
+      "summary_ko": "Inkling-2-Mini를 추가 학습·파인튜닝해 만든 모델 공개",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-02T06:20:01+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50721160",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-02T06:20:01+09:00"
+    },
+    {
+      "id": "982c31265ae3000c",
+      "title_ko": "Amazon Ergo: 빠르고 비용 효율적인 오픈 웨이트 모델",
+      "summary_ko": "Amazon이 첫 오픈 웨이트 모델 Ergo를 Hugging Face에 공개",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-02T02:52:30+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50718402",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "45e4687db9fda0c0",
+          "title_ko": "Amazon Ergo: 빠르고 비용 효율적인 오픈 웨이트 모델",
+          "url": "https://news.hada.io/topic?id=38205",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-12-02T02:52:30+09:00"
+    },
+    {
+      "id": "1f3470b8b0bbe7b8",
+      "title_ko": "CellGemma: 세포 반응 예측으로 암 연구 가속",
+      "summary_ko": "후보 치료제에 대한 인간 세포 반응을 예측해 암 치료 전략 우선순위 선정 지원",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-02T02:06:27+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50717614",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-02T02:06:27+09:00"
+    },
+    {
+      "id": "a20805e4e2a8c492",
+      "title_ko": "Claude의 5분 타이머가 코딩 비용의 23% 차지",
+      "summary_ko": "30일 트래픽서 5~30분 중단으로 Claude 비용 15.2%, GPT 0.8% 손실",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-02T01:27:59+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50717029",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "232400b72f2389ef",
+          "title_ko": "Claude 5분 프롬프트 캐시 vs GPT 30분 캐시: 잠시 멈추는 데 드는 비용",
+          "url": "https://news.hada.io/topic?id=38206",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-12-02T01:27:59+09:00"
+    },
+    {
+      "id": "8ce253a3f85cd04a",
+      "title_ko": "DR Tulu 2 소개: 다양한 시뮬레이션 환경에서 훈련한 오픈 딥리서치 에이전트",
+      "summary_ko": "다양한 시뮬레이션 환경에서 훈련한 오픈 딥리서치 에이전트 DR Tulu 2 공개",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source": "huggingface",
+      "source_name": "Hugging Face 블로그",
+      "published_at": "2026-12-02T00:56:55+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-02T00:56:55+09:00"
+    },
+    {
+      "id": "9481c9bad7bc5229",
+      "title_ko": "설정을 통한 하네스 엔지니어링: VAKRA가 CUGA에 가르친 것",
+      "summary_ko": "VAKRA 벤치마크 경험을 바탕으로 CUGA 에이전트의 설정 기반 하네스 엔지니어링 설명",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "source": "huggingface",
+      "source_name": "Hugging Face 블로그",
+      "published_at": "2026-12-02T00:50:26+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-02T00:50:26+09:00"
+    },
+    {
+      "id": "d67c17247bc53687",
+      "title_ko": "Show HN: GoModel – 오픈소스 AI 게이트웨이, LiteLLM 대안",
+      "summary_ko": "Docker pull 14.5만 회, 기여자 45명 이상, LiteLLM 이전 사례 확인",
+      "url": "https://gomodel.enterpilot.io/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-01T23:24:52+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50715415",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-01T23:24:52+09:00"
+    },
+    {
+      "id": "8240c66d18948650",
+      "title_ko": "Squashfs: AI 관련 문제와 AI 스타일 문제 다수 수정",
+      "summary_ko": "23개 패치 시리즈 v3으로 Squashfs 수정안 제출",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "source": "hn-ai",
+      "source_name": "Hacker News AI",
+      "published_at": "2026-12-01T21:13:00+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50713966",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-01T21:13:00+09:00"
+    },
+    {
+      "id": "11cdfbad29b1808a",
+      "title_ko": "Show HN: 코딩 에이전트가 쓴 글을 다듬는 GUI",
+      "summary_ko": "Claude Code·pi의 PR 설명·이슈를 실시간 미리보기로 편집 후 반환",
+      "url": "https://draftmux.raine.dev/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-01T20:29:50+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50713581",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-01T20:29:50+09:00"
+    },
+    {
+      "id": "7b1451fc786c34f9",
+      "title_ko": "전문가들에겐 파트너가 있다: 함께 유지할 HOPE",
+      "summary_ko": "전문가(expert)들을 함께 묶어 유지하는 방법 HOPE를 다룬 연구",
+      "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+      "source": "huggingface",
+      "source_name": "Hugging Face 블로그",
+      "published_at": "2026-11-09T21:34:29+09:00",
+      "discussion_url": null,
+      "reminder": true,
+      "first_posted_at": "2026-11-10T12:33:02+09:00",
+      "related": [],
+      "ref_time": "2026-12-01T18:00:10+09:00"
+    },
+    {
+      "id": "a4b23e620710e712",
+      "title_ko": "Hetzner 추론 API (Inference API)",
+      "summary_ko": "GLM·Kolibri·BGE M3를 OpenAI 호환 API로 제공, EU 호스팅",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-01T17:51:47+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50712416",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "3e5380c55b57d466",
+          "title_ko": "Hetzner Inference API - EU에서 호스팅하는 OpenAI 호환 AI 추론 API",
+          "url": "https://news.hada.io/topic?id=38189",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-12-01T17:51:47+09:00"
+    },
+    {
+      "id": "9433cc75a7ef2126",
+      "title_ko": "Bob's Company",
+      "summary_ko": "AI 덕분에 소유자가 다시 운영의 주도권을 쥐게 됐다는 내용",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-01T17:46:34+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50712373",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-01T17:46:34+09:00"
+    },
+    {
+      "id": "5a6294e1892881ae",
+      "title_ko": "노타, 334억 규모 전략적 투자 유치 ··· 글로벌 AI 추론 최적화 사업 가속",
+      "summary_ko": "SBVA·SK네트웍스·인터레이스자산운용 참여, 사모 전환사채 방식으로 334억원 조달",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300753",
+      "source": "datanet",
+      "source_name": "데이터넷",
+      "published_at": "2026-12-01T16:52:51+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "5986260c77ee62c6",
+          "title_ko": "노타, SBVA·SK네트웍스 등서 334억 투자 유치…\"AI 추론 최적화 글로벌 확대\"",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218003",
+          "source_name": "AI타임스"
+        }
+      ],
+      "ref_time": "2026-12-01T16:52:51+09:00"
+    },
+    {
+      "id": "1c6114babb4b3e48",
+      "title_ko": "“산업 현장 파고드는 피지컬 AI ··· 물류·제조·화학까지 적용 확대”",
+      "summary_ko": "AWS re:Invent서 피지컬 AI 스타트업들이 대규모 배포용 기술 선보여",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300738",
+      "source": "datanet",
+      "source_name": "데이터넷",
+      "published_at": "2026-12-01T16:29:50+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "da7450fd6c6d0df2",
+          "title_ko": "AWS, ‘프런티어 엔지니어링’ 제시 ··· SW 개발 방식 혁신 가속화",
+          "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300746",
+          "source_name": "데이터넷"
+        },
+        {
+          "id": "dc646314ee343327",
+          "title_ko": "“AI 에이전트, 클라우드 핵심 사용자 된다 ··· 인프라 혁신 가속화”",
+          "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300771",
+          "source_name": "데이터넷"
+        }
+      ],
+      "ref_time": "2026-12-01T16:29:50+09:00"
+    },
+    {
+      "id": "ecfee8d85832f545",
+      "title_ko": "아르토에이아이, 산업용 온디바이스 '음성 AI'로 시드 투자 유치",
+      "summary_ko": "매쉬업벤처스 투자, 90~110dB 소음에서도 인식 정확도 90% 이상",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217973",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "published_at": "2026-12-01T14:48:46+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "9e88eb92dc462a4d",
+          "title_ko": "매쉬업벤처스, 산업 현장용 온디바이스 음성 AI ‘아르토에이아이’에 시드 투자",
+          "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300754",
+          "source_name": "데이터넷"
+        }
+      ],
+      "ref_time": "2026-12-01T14:48:46+09:00"
+    },
+    {
+      "id": "8efba2c14378f0b2",
+      "title_ko": "Google, 검색 기록 유지하면서 AI 학습 거부 설정 도입",
+      "summary_ko": "검색 서비스 기록을 켠 채 향후 활동의 AI 모델 학습 활용 거부 가능",
+      "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+      "source": "thehackernews",
+      "source_name": "The Hacker News",
+      "published_at": "2026-12-01T14:27:31+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "5ce3e2ad5cd95f26",
+          "title_ko": "구글, 검색 넘어 맞춤형 정보 제공...없는 콘텐츠도 AI로 생성",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217977",
+          "source_name": "AI타임스"
+        }
+      ],
+      "ref_time": "2026-12-01T14:27:31+09:00"
+    },
+    {
+      "id": "4f6cf397732271c3",
+      "title_ko": "Claude Code 세션 하나에서 에이전트 팀으로",
+      "summary_ko": "SeaCat 개발자, 야간 1시간 기능 개발에서 에이전트 팀 제작 베타 테스트로 전환",
+      "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+      "source": "hn-ai",
+      "source_name": "Hacker News AI",
+      "published_at": "2026-12-01T11:30:07+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50710011",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-01T11:30:07+09:00"
+    },
+    {
+      "id": "6711c1befe5c49c0",
+      "title_ko": "Anthropic, 안전성 개선 위해 고급 AI 모델 출시 중단",
+      "summary_ko": "Anthropic이 안전성 개선을 이유로 고급 AI 모델 출시 중단",
+      "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+      "source": "hn-ai",
+      "source_name": "Hacker News AI",
+      "published_at": "2026-12-01T02:23:22+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50702803",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-01T02:23:22+09:00"
+    }
+  ]
+}
