@@ -1,0 +1,323 @@
+{
+  "category": "security",
+  "board": "보안 뉴스",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T12:30:02+09:00",
+  "first_generated_at": "2026-12-08T12:30:02+09:00",
+  "items": [
+    {
+      "id": "d07eeac9488366ff",
+      "title_ko": "보안 사고 후속 조치",
+      "summary_ko": "Erlang 생태계 패키지 관리자 측의 보안 사고 후속 경과 공지",
+      "url": "https://hex.pm/blog/security-incident-follow-up",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-08T03:57:37+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50798961",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-08T03:57:37+09:00"
+    },
+    {
+      "id": "4c5e91a61efa128c",
+      "title_ko": "Little Snitch 7 출시",
+      "summary_ko": "사용자 모르게 개인 데이터가 인터넷으로 나가는 것을 막는 프라이버시 도구 새 버전",
+      "url": "https://www.obdev.at/products/littlesnitch/index.html",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-08T01:35:15+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50797207",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-08T01:35:15+09:00"
+    },
+    {
+      "id": "2431274af3c43b31",
+      "title_ko": "출구 표지: 주거용 프록시 백홀 인프라 심층 분석",
+      "summary_ko": "주거용 프록시 서버의 백홀 인프라를 역공학해 출구 노드 탐지 단서 제시",
+      "url": "https://arxiv.org/abs/2612.07426",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-08T01:26:54+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50797112",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-08T01:26:54+09:00"
+    },
+    {
+      "id": "90ac76e5f96e3e84",
+      "title_ko": "의원들, 신원 확인 업체의 데이터 보안 조사",
+      "summary_ko": "미 의회 의원들이 신원 확인 업체들의 데이터 보안 실태 조사 착수",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "source": "hn-security",
+      "source_name": "Hacker News 보안",
+      "published_at": "2026-12-08T00:19:41+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50796259",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-08T00:19:41+09:00"
+    },
+    {
+      "id": "f7958679a1ae32c4",
+      "title_ko": "Ask HN: DoorDash의 2억 7,400만 계정 유출 통지를 받았나요?",
+      "summary_ko": "HIBP로 유출을 알게 됐으나 DoorDash의 직접 통지 메일은 없었다는 사용자 문의",
+      "url": "https://news.ycombinator.com/item?id=50795410",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-07T23:06:55+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50795410",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "3740fa4cfa112e4d",
+          "title_ko": "Ask HN: DoorDash에서 2억 7,400만 계정의 데이터 유출에 대해 통지받으셨나요?",
+          "url": "https://news.hada.io/topic?id=38551",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-12-07T23:06:55+09:00"
+    },
+    {
+      "id": "77d9247d3f2c39ce",
+      "title_ko": "핵심 타원곡선 P-256, 29세로 사망",
+      "summary_ko": "인터넷 보안 대부분을 지탱해 온 P-256 타원곡선의 역사와 퇴장을 다룬 글",
+      "url": "https://www.int08h.com/post/p-256-obituary/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-07T22:02:00+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50794739",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-07T22:02:00+09:00"
+    },
+    {
+      "id": "7a396b5d96fe5456",
+      "title_ko": "www.google.com에서 RCE를 발견했다",
+      "summary_ko": "구글 폼이 답변을 Django 템플릿으로 처리하는 점을 이용해 Python 코드 실행 성공",
+      "url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-07T21:47:01+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50794603",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-07T21:47:01+09:00"
+    },
+    {
+      "id": "6d859339b158cafc",
+      "title_ko": "Upload2Shell 취약점 (CVE-2026-125396)",
+      "summary_ko": "CVE-2026-125396으로 식별된 Upload2Shell 취약점 공개",
+      "url": "https://pwn.ai/upload2shell",
+      "source": "hn-security",
+      "source_name": "Hacker News 보안",
+      "published_at": "2026-11-22T03:29:29+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50592097",
+      "reminder": true,
+      "first_posted_at": "2026-11-22T12:40:40+09:00",
+      "related": [],
+      "ref_time": "2026-12-07T21:00:01+09:00"
+    },
+    {
+      "id": "4cb2fb025b2b820f",
+      "title_ko": "GPGME 관련 GnuPG 보안 권고",
+      "summary_ko": "GnuPG 프로젝트가 GPGME 라이브러리 관련 보안 권고 발표",
+      "url": "https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000517.html",
+      "source": "hn-security",
+      "source_name": "Hacker News 보안",
+      "published_at": "2026-11-21T17:32:58+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50587208",
+      "reminder": true,
+      "first_posted_at": "2026-11-22T12:40:40+09:00",
+      "related": [],
+      "ref_time": "2026-12-07T21:00:01+09:00"
+    },
+    {
+      "id": "97e21cfd9562272a",
+      "title_ko": "TeamViewer의 RCE 익스플로잇",
+      "summary_ko": "원격 접속 소프트웨어 TeamViewer의 원격 코드 실행 취약점 익스플로잇 공개",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-07T20:35:17+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50793983",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "96c0b2e9bea558cc",
+          "title_ko": "TeamViewer, CVSS 10.0 치명적 원격 코드 실행 취약점 경고",
+          "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+          "source_name": "The Hacker News"
+        },
+        {
+          "id": "cd2fdb85279fcb8c",
+          "title_ko": "TeamViewer의 원격 코드 실행(RCE) 익스플로잇",
+          "url": "https://news.hada.io/topic?id=38542",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-12-07T20:35:17+09:00"
+    },
+    {
+      "id": "8d2b78706b9426c1",
+      "title_ko": "AWS, AI 에이전트를 위한 로컬 자격 증명 데몬 공개",
+      "summary_ko": "임시 자격 증명만 프로세스에 전달, 장기 키는 키체인·TPM에 암호화 보관",
+      "url": "https://news.hada.io/topic?id=38502",
+      "source": "geeknews",
+      "source_name": "GeekNews",
+      "published_at": "2026-12-07T10:00:03+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-07T10:00:03+09:00"
+    },
+    {
+      "id": "e58620ca35047779",
+      "title_ko": "일본 데이터 유출 잇따라, 단일 마케팅 도구가 원인",
+      "summary_ko": "수백 개 기업 영향, 주요 은행·소매업체에서 수백만 건 고객 기록 유출",
+      "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-07T07:59:51+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50788834",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-07T07:59:51+09:00"
+    },
+    {
+      "id": "2fd1b547f226cc83",
+      "title_ko": "NSA, AI 기반 암호 연구에 제한 검토",
+      "summary_ko": "NSA가 AI를 활용한 암호 관련 작업에 대한 제한 방안 검토",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "source": "hn-ai",
+      "source_name": "Hacker News AI",
+      "published_at": "2026-12-07T05:29:13+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50787397",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-07T05:29:13+09:00"
+    },
+    {
+      "id": "4b3fac51bd36ec78",
+      "title_ko": "LLM 허니팟 네트워크 운영에서 얻은 교훈",
+      "summary_ko": "가짜 LLM 서버 14대가 4주간 11,312개 주소의 요청 426,832건 수집",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-07T05:02:17+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50787125",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-07T05:02:17+09:00"
+    },
+    {
+      "id": "0d84139e1919899a",
+      "title_ko": "타원곡선을 얼마나 빨리 깰 수 있을까?",
+      "summary_ko": "36비트 브라우저 연습부터 TLS·비트코인까지 해독 속도를 추적하는 일일 스피드런",
+      "url": "https://ecdlp.live/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-07T02:44:04+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50785772",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-07T02:44:04+09:00"
+    },
+    {
+      "id": "ed059d0987aec849",
+      "title_ko": "Project Gutenberg, 훼손범이 도서 페이지를 링크 팜으로 바꿔 오프라인 상태",
+      "summary_ko": "3일 만에 피해 복구, 대학 호스트의 복구 승인 대기",
+      "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-07T01:32:32+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50785118",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-07T01:32:32+09:00"
+    },
+    {
+      "id": "961e0cb6628c16dc",
+      "title_ko": "Intel, 여러 CPU 세대의 하이퍼스레딩 결함 확인",
+      "summary_ko": "Alder Lake 등 Core 프로세서 여러 세대 영향, 공식 문서화",
+      "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-06T16:53:47+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50781892",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "98cd7671b794d7d9",
+          "title_ko": "Intel, 여러 CPU의 Hyper-Threading 결함 확인",
+          "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+          "source_name": "Hacker News 1면"
+        }
+      ],
+      "ref_time": "2026-12-06T16:53:47+09:00"
+    },
+    {
+      "id": "096e562cfe0f2b93",
+      "title_ko": "Minisign 2 Is Here",
+      "summary_ko": "2015년 첫 공개 이후 약 12년 만의 새 버전, SLH-DSA 서명 지원",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-06T15:49:14+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50781605",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "07837354862e222f",
+          "title_ko": "Minisign 2 출시, 양자내성 SLH-DSA 서명 지원",
+          "url": "https://news.hada.io/topic?id=38481",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-12-06T15:49:14+09:00"
+    },
+    {
+      "id": "a0ed7c740be10e6f",
+      "title_ko": "WordPress 플러그인 WP Rocket CVE-2026-125812: 실제 악용 사례 분석",
+      "summary_ko": "WP Rocket 취약점 CVE-2026-125812의 실제 공격 사례 분석",
+      "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-06T15:12:48+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50781441",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-06T15:12:48+09:00"
+    },
+    {
+      "id": "eb7f73208c6d16f2",
+      "title_ko": "Ed25519 교체 및 양자 안전 Polyproto에 관한 성명",
+      "summary_ko": "Cloudflare·NSA의 최근 발표에 대응한 Ed25519 교체 방침 설명",
+      "url": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-06T14:32:56+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50781274",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-06T14:32:56+09:00"
+    }
+  ]
+}
