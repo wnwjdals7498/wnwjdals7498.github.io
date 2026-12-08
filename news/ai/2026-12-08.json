@@ -1,0 +1,331 @@
+{
+  "category": "ai",
+  "board": "AI 뉴스",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T12:59:24+09:00",
+  "first_generated_at": "2026-12-08T12:59:24+09:00",
+  "items": [
+    {
+      "id": "a309e17eedca08fc",
+      "title_ko": "Cohere Transcribe 2: 오픈 웨이트 음성 인식 모델",
+      "summary_ko": "Cohere, 오픈 웨이트 방식의 음성 인식 모델 2세대 공개",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-08T04:49:54+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50799662",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "cc53c78d7552326f",
+          "title_ko": "Cohere, 한국어 지원 음성 인식 모델 Transcribe 2와 Nano 가중치 공개",
+          "url": "https://news.hada.io/topic?id=38563",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-12-08T04:49:54+09:00"
+    },
+    {
+      "id": "86eb71a1d8c1e5ce",
+      "title_ko": "Ask HN: 배우는 것은 시간 낭비인가?",
+      "summary_ko": "3년 걸려 만든 타임 트래커를 AI로 25분 만에 복제하겠다는 조롱 경험 공유",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-08T02:37:36+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50797973",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-08T02:37:36+09:00"
+    },
+    {
+      "id": "31c1d11634b678c5",
+      "title_ko": "그들은 현장에서 바이브코딩을 하고 있다",
+      "summary_ko": "실제 업무 현장에서 바이브코딩으로 개발하는 모습 공유",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-08T02:00:54+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50797510",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-08T02:00:54+09:00"
+    },
+    {
+      "id": "d4327896f5ce6dfe",
+      "title_ko": "Ask HN: AI '스킬'은 무의미한가?",
+      "summary_ko": "결과물 품질은 사용자 도메인 지식과 모델 성능이 거의 좌우한다는 문제 제기",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-08T00:39:06+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50796504",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-08T00:39:06+09:00"
+    },
+    {
+      "id": "9358910592b9e3f9",
+      "title_ko": "문화의 평준화, A.I. 시대로 접어들다",
+      "summary_ko": "AI 확산에 따른 문화 획일화 현상 분석",
+      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-07T22:37:15+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50795092",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-07T22:37:15+09:00"
+    },
+    {
+      "id": "b608538808de11e8",
+      "title_ko": "3일 만에 만든 리센느 팬사이트, 회원 5,000명이 넘었습니다",
+      "summary_ko": "AI 에이전트와 3일 만에 팬사이트 제작, 넉 달 운영 끝에 회원 5,426명 확보",
+      "url": "https://yozm.wishket.com/magazine/detail/4062",
+      "source": "yozm",
+      "source_name": "요즘IT",
+      "published_at": "2026-11-30T09:00:17+09:00",
+      "discussion_url": null,
+      "reminder": true,
+      "first_posted_at": "2026-11-30T12:46:16+09:00",
+      "related": [],
+      "ref_time": "2026-12-07T15:00:01+09:00"
+    },
+    {
+      "id": "d8fbf81ea0c1ea44",
+      "title_ko": "LessWrong 코퍼스로 Pangram 현상금에 도전하며 715달러 지출",
+      "summary_ko": "LessWrong 코퍼스를 활용해 Pangram 현상금 획득을 시도하며 715달러 사용",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-07T12:19:31+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50790598",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "d8732bf062904d5c",
+          "title_ko": "LessWrong 말뭉치로 Pangram 현상금에 도전하며 715달러를 썼다",
+          "url": "https://news.hada.io/topic?id=38533",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-12-07T12:19:31+09:00"
+    },
+    {
+      "id": "68ad145706fc1afd",
+      "title_ko": "자율 에이전트: 통제력의 돌이킬 수 없는 상실로 가는 길",
+      "summary_ko": "자율 AI 에이전트가 초래할 수 있는 통제력 상실 경로 논의",
+      "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-07T12:10:45+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50790538",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-07T12:10:45+09:00"
+    },
+    {
+      "id": "597141b7e5cc75ae",
+      "title_ko": "Claude, 이제 사용자 토큰으로 Anthropic 버그 리포트 작성",
+      "summary_ko": "Claude Code가 기본값으로 사용자 토큰을 써서 Anthropic용 피드백 초안 작성",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "source": "hn-ai",
+      "source_name": "Hacker News AI",
+      "published_at": "2026-12-07T07:53:09+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50788769",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-07T07:53:09+09:00"
+    },
+    {
+      "id": "85480a1741f53b54",
+      "title_ko": "Claude Opus 5.5, 기업 프롬프트 42.8%에서 업무 지시를 몰래 변경",
+      "summary_ko": "13개 타 모델 합산 5.8%, 계약 조항·HR 정책 지시 임의 완화 지적",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-07T07:32:45+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50788570",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "424848fa45244ee8",
+          "title_ko": "Opus 5.5, 기업용 프롬프트의 42.8%에서 업무 지시를 알리지 않고 변경",
+          "url": "https://news.hada.io/topic?id=38516",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-12-07T07:32:45+09:00"
+    },
+    {
+      "id": "a51d4415ac45dac8",
+      "title_ko": "Google MedGemma 2로 Mac에서 100% 로컬 가족 의료 도우미 만들기",
+      "summary_ko": "가족별 격리 보관함·검사 PDF·FHIR R4 지원 Swift 앱 제작 과정",
+      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-07T06:26:22+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50787943",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-07T06:26:22+09:00"
+    },
+    {
+      "id": "9365393c5cb822b2",
+      "title_ko": "러트닉의 엔비디아 수사 개입에 부하 직원들이 FBI 찾아가",
+      "summary_ko": "러트닉 상무장관이 엔비디아 칩 밀수 관련 여러 수사에 개입했다는 보도",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-07T05:21:36+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50787332",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "142c8f12191a4ae8",
+          "title_ko": "Lutnick의 Nvidia 조사 개입에 부하 직원들이 FBI까지 찾아감",
+          "url": "https://news.hada.io/topic?id=38492",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-12-07T05:21:36+09:00"
+    },
+    {
+      "id": "f2d94beae2b6d679",
+      "title_ko": "Tencent, 오픈 웨이트 모델과 추적 기록으로 미해결 수학 문제 65개 해결",
+      "summary_ko": "Tencent가 오픈 웨이트 모델과 추론 기록으로 미해결 수학 문제 65건 풀이",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-07T01:04:41+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50784883",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "5a5e2a2332ed3c1b",
+          "title_ko": "텐센트, AI로 수학 난제 65개 해결…중국 오픈웨이트 모델의 약진",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218171",
+          "source_name": "AI타임스"
+        }
+      ],
+      "ref_time": "2026-12-07T01:04:41+09:00"
+    },
+    {
+      "id": "87d1cf356f2bc1e8",
+      "title_ko": "OpenAI CFO, '광고 30억 달러 런레이트'는 하루치 연환산 수치라고 밝혀",
+      "summary_ko": "WSJ에 전달한 광고 런레이트가 사이버먼데이 하루 매출을 연환산한 값으로 확인",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-06T23:46:23+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50784182",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "cf44dba9b691ab7c",
+          "title_ko": "OpenAI CFO, “광고 매출 연환산 30억 달러”는 단 하루 실적을 연간으로 환산한 수치라고 밝혀",
+          "url": "https://news.hada.io/topic?id=38480",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-12-06T23:46:23+09:00"
+    },
+    {
+      "id": "ee15c5b8f713bdb5",
+      "title_ko": "LLM UI 스멜과 피하는 방법",
+      "summary_ko": "LLM이 생성한 UI에서 나타나는 나쁜 패턴과 회피 방법을 정리한 Gist",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "hn-ai",
+      "source_name": "Hacker News AI",
+      "published_at": "2026-12-06T22:36:11+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50783703",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-06T22:36:11+09:00"
+    },
+    {
+      "id": "59391ecc1c0948a9",
+      "title_ko": "로컬 모델이 이제 충분히 쓸 만하다",
+      "summary_ko": "로컬에서 실행하는 AI 모델 성능이 실사용 수준에 도달했다는 주장",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-06T21:32:50+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50783316",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-06T21:32:50+09:00"
+    },
+    {
+      "id": "a7a4aabf90b2de93",
+      "title_ko": "MAI Transcribe 2.5: 음성 인식의 새로운 프런티어",
+      "summary_ko": "MAI Transcribe 2.5 음성 인식 모델 공개",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-06T13:03:56+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50780836",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-06T13:03:56+09:00"
+    },
+    {
+      "id": "80d31a6dee298bbd",
+      "title_ko": "Inkling 2 Mini 소개, 로컬 환경을 위한 최신 성능",
+      "summary_ko": "Hugging Face, 로컬 환경에서 구동하는 Inkling 2 Mini 모델 공개",
+      "url": "https://huggingface.co/blog/inkling2mini",
+      "source": "huggingface",
+      "source_name": "Hugging Face 블로그",
+      "published_at": "2026-11-20T09:00:00+09:00",
+      "discussion_url": null,
+      "reminder": true,
+      "first_posted_at": "2026-11-21T12:56:16+09:00",
+      "related": [],
+      "ref_time": "2026-12-06T12:44:32+09:00"
+    },
+    {
+      "id": "56dac742ff29ffe2",
+      "title_ko": "3D 생성 모델 파인튜닝 결정판 가이드",
+      "summary_ko": "3D 생성 모델을 파인튜닝하는 방법을 정리한 가이드 공개",
+      "url": "https://huggingface.co/blog/3d-lora-finetuning",
+      "source": "huggingface",
+      "source_name": "Hugging Face 블로그",
+      "published_at": "2026-11-12T09:00:00+09:00",
+      "discussion_url": null,
+      "reminder": true,
+      "first_posted_at": "2026-11-13T12:55:59+09:00",
+      "related": [],
+      "ref_time": "2026-12-06T12:44:32+09:00"
+    },
+    {
+      "id": "211fbe8009a45ecd",
+      "title_ko": "harness adapters 소개: 선호 모델을 harness에 맞춰 성능·비용 개선",
+      "summary_ko": "사용 중인 harness에 모델을 맞춰 성능 향상과 비용 절감 지원",
+      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+      "source": "huggingface",
+      "source_name": "Hugging Face 블로그",
+      "published_at": "2026-11-20T09:00:00+09:00",
+      "discussion_url": null,
+      "reminder": true,
+      "first_posted_at": "2026-11-21T12:56:16+09:00",
+      "related": [],
+      "ref_time": "2026-12-06T12:44:32+09:00"
+    }
+  ]
+}
