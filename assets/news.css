@@ -47,6 +47,13 @@ a:hover { text-decoration: underline; }
 .n-related { margin: 0; font-size: 13px; color: var(--n-muted); }
 .n-related .n-rel-src { font-weight: 700; color: #33445c; }
 
+/* youtube 게시판 */
+.n-digest { border-color: #b9e6d8; background: #f4fbf8; }
+.n-orig { margin: 0 0 8px; color: var(--n-muted); font-size: 12px; overflow-wrap: anywhere; }
+.n-points { margin: 0 0 8px; padding-left: 18px; color: #33445c; font-size: 15px; overflow-wrap: anywhere; }
+.n-points li + li { margin-top: 4px; }
+.n-archive { margin-top: 8px; }
+
 /* 하단 이동 */
 .n-pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin-top: 26px; }
 .n-pager a, .n-pager span { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--n-line); border-radius: 10px; background: var(--n-card); font-size: 14px; font-weight: 800; }

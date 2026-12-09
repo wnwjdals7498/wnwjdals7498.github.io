@@ -1,0 +1,366 @@
+{
+  "category": "security",
+  "board": "보안 뉴스",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T12:30:03+09:00",
+  "first_generated_at": "2026-12-09T12:30:03+09:00",
+  "items": [
+    {
+      "id": "11e5baffdfc52dc3",
+      "title_ko": "앤트로픽, 클로드 활용한 현행 암호 공격 연구 금지",
+      "summary_ko": "이용 정책 개정으로 현행 암호 해독 기법 개발과 관련 수학 문제 풀이 금지",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147869",
+      "source": "boannews",
+      "source_name": "보안뉴스",
+      "published_at": "2026-12-09T09:38:19+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "d929935eb059c4ee",
+          "title_ko": "앤트로픽, '클로드' 암호 해독 연구 금지...전문 연구자도 제한",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218241",
+          "source_name": "AI타임스"
+        }
+      ],
+      "ref_time": "2026-12-09T09:38:19+09:00"
+    },
+    {
+      "id": "b4e6a1b664d9e709",
+      "title_ko": "고영테크놀로지 기술자료 유출됐나... 해커, 협상 안 하자 데이터 공개",
+      "summary_ko": "랜섬웨어 에베레스트, 10.3GB·828개 파일 탈취 주장",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147859",
+      "source": "boannews",
+      "source_name": "보안뉴스",
+      "published_at": "2026-12-09T08:20:00+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-09T08:20:00+09:00"
+    },
+    {
+      "id": "bae1fe270bae562b",
+      "title_ko": "iis2bleed: http.sys의 HTTP/2 over-read로 IIS machineKey 유출",
+      "summary_ko": "CVE-2026-145705, 인증 없이 web.config 읽고 명령 실행 가능",
+      "url": "https://iis2bleed.com/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-09T05:40:13+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50814259",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "e73088ee94ff13f6",
+          "title_ko": "NemesIIS: Microsoft IIS와 ASP.NET의 사전 인증 원격 코드 실행",
+          "url": "https://www.slcyber.io/research/nemesiis",
+          "source_name": "Hacker News 1면"
+        }
+      ],
+      "ref_time": "2026-12-09T05:40:13+09:00"
+    },
+    {
+      "id": "c4d12c020c937e9f",
+      "title_ko": "Un cri de Cœur chiffré: 암호 연구에 LLM 사용을 제한하는 것은 잘못",
+      "summary_ko": "암호학 연구에서 LLM 사용을 제한하는 조치에 반대하는 주장",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "source": "hn-ai",
+      "source_name": "Hacker News AI",
+      "published_at": "2026-12-09T04:57:30+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50813672",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-09T04:57:30+09:00"
+    },
+    {
+      "id": "69802d9bcfd31471",
+      "title_ko": "AI가 디지털 보안 핵심 도구 위협할 수 있다, NSA 우려",
+      "summary_ko": "NSA의 AI 관련 디지털 보안 우려를 다룬 보도",
+      "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-09T03:55:56+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50812735",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-09T03:55:56+09:00"
+    },
+    {
+      "id": "9e5d683e023b351b",
+      "title_ko": "암호 해독 관련 이용 정책 및 사이버 안전장치 업데이트",
+      "summary_ko": "널리 쓰이는 암호를 깨는 새 방법이나 개선 방식을 막기 위해 정책 확대",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-09T02:19:39+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50811208",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-09T02:19:39+09:00"
+    },
+    {
+      "id": "c35d5278e12b8ead",
+      "title_ko": "EU, Chat Control 대량 감시를 뒷문으로 추진",
+      "summary_ko": "브뤼셀, 시민 사적 통신 대량 스캔 도구를 영구 법제화 추진",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-09T01:59:41+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50810882",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "9ca02368c094f8c9",
+          "title_ko": "EU, Chat Control 대규모 감시를 우회적으로 도입하려 한다",
+          "url": "https://news.hada.io/topic?id=38620",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-12-09T01:59:41+09:00"
+    },
+    {
+      "id": "4cf464d1ad9d389f",
+      "title_ko": "Australia Post 해킹, 고객 500만 명 데이터 접근",
+      "summary_ko": "고객 약 500만 명과 직원 수십만 명의 데이터 접근 확인",
+      "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-09T00:15:31+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50809429",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-09T00:15:31+09:00"
+    },
+    {
+      "id": "7553aa309634ed79",
+      "title_ko": "Fortra, AI 기반 공격 보고 후 Cobalt Strike 라이선스 키 전부 폐기",
+      "summary_ko": "조사 진행 중, 고객 정보·다운로드 패키지는 영향 없다고 판단",
+      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+      "source": "thehackernews",
+      "source_name": "The Hacker News",
+      "published_at": "2026-12-08T22:31:48+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "1c76c91a8358167b",
+          "title_ko": "AI 기반 공격 받은 포트라, 코발트스트라이크 라이선스 전면 폐기",
+          "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301040",
+          "source_name": "데이터넷"
+        }
+      ],
+      "ref_time": "2026-12-08T22:31:48+09:00"
+    },
+    {
+      "id": "984b97d61b2cc56b",
+      "title_ko": "HashiCorp 침해 발생",
+      "summary_ko": "12월 5일 CI 시스템 악성 활동 확인, 빌드·서명 자격증명 유출 여부 조사",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-08T21:57:15+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50807594",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "135d73ae3daf67ef",
+          "title_ko": "HashiCorp가 침해당함",
+          "url": "https://news.hada.io/topic?id=38611",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-12-08T21:57:15+09:00"
+    },
+    {
+      "id": "516822d9849db0e4",
+      "title_ko": "공장 멈춘 LG엔솔... “멀티클라우드 등 ‘집중화’ 위험 재고해야\"",
+      "summary_ko": "전문가들, 멀티클라우드 도입 등 중단 없는 체계 마련 촉구",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147858",
+      "source": "boannews",
+      "source_name": "보안뉴스",
+      "published_at": "2026-12-08T19:45:00+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "478ebe383c88cc70",
+          "title_ko": "[배종찬의 보안 빅데이터] LG에너지솔루션 ‘해킹 셧다운’의 뼈아픈 경고",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147877",
+          "source_name": "보안뉴스"
+        }
+      ],
+      "ref_time": "2026-12-08T19:45:00+09:00"
+    },
+    {
+      "id": "7146a43f25c23d07",
+      "title_ko": "NHN클라우드 데이터센터 해킹에 NHN페이코도 570만명 대규모 유출사고",
+      "summary_ko": "11월 29일 공격 시작, 관리자 권한 탈취 후 악성코드 설치",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147856",
+      "source": "boannews",
+      "source_name": "보안뉴스",
+      "published_at": "2026-12-08T16:06:00+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "741b9633c44474e7",
+          "title_ko": "NHN페이코 606만명 개인정보 유출…클라우드 침해 여파",
+          "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301035",
+          "source_name": "데이터넷"
+        }
+      ],
+      "ref_time": "2026-12-08T16:06:00+09:00"
+    },
+    {
+      "id": "3da0b34c8060449f",
+      "title_ko": "CISA, 해커가 악용 중인 치명적 Microsoft Exchange 취약점 경고",
+      "summary_ko": "스푸핑 취약점 CVE-2026-145693 CVSS 9.3, KEV 목록 추가",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "source": "thehackernews",
+      "source_name": "The Hacker News",
+      "published_at": "2026-12-08T15:10:57+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "ad8ddef21afbebfd",
+          "title_ko": "조작 메일 열면 악성 코드 실행될 수도... 마이크로소프트 익스체인지 결함 악용 중",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147840",
+          "source_name": "보안뉴스"
+        }
+      ],
+      "ref_time": "2026-12-08T15:10:57+09:00"
+    },
+    {
+      "id": "d3dc326c4e3f20a1",
+      "title_ko": "GL.iNet 보안 공지 2026-11-20",
+      "summary_ko": "GL.iNet이 2026년 11월 20일자 보안 공지 게시",
+      "url": "https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20",
+      "source": "hn-security",
+      "source_name": "Hacker News 보안",
+      "published_at": "2026-11-23T08:06:37+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50604988",
+      "reminder": true,
+      "first_posted_at": "2026-11-23T12:47:36+09:00",
+      "related": [],
+      "ref_time": "2026-12-08T13:08:59+09:00"
+    },
+    {
+      "id": "5cc0b3bf0f56557a",
+      "title_ko": "AI 공급망 보안: 카나리 토큰이 찾아낸 것",
+      "summary_ko": "AI 프롬프트 200만 건에 토큰을 심어 제공사 침해 3건 확인",
+      "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
+      "source": "hn-security",
+      "source_name": "Hacker News 보안",
+      "published_at": "2026-11-22T14:11:43+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50596511",
+      "reminder": true,
+      "first_posted_at": "2026-11-23T12:47:36+09:00",
+      "related": [],
+      "ref_time": "2026-12-08T13:08:59+09:00"
+    },
+    {
+      "id": "30711ff3fd7b1049",
+      "title_ko": "한화비전 “전 세계 물리보안 리더 10명 중 8명, AI 영상보안 투자 확대”... 글로벌 보고서 공개",
+      "summary_ko": "드라이브 리서치와 4개 권역 물리보안 리더 조사, AI 영상보안 투자 확대 계획 확인",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147845",
+      "source": "boannews",
+      "source_name": "보안뉴스",
+      "published_at": "2026-12-08T11:01:58+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "911808c142dd4da0",
+          "title_ko": "“AI 영상보안, 자산 보호 넘어 기업 운영·의사결정 도구로 진화”",
+          "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301018",
+          "source_name": "데이터넷"
+        }
+      ],
+      "ref_time": "2026-12-08T11:01:58+09:00"
+    },
+    {
+      "id": "b8f4e731b21d464f",
+      "title_ko": "Allstate CEO, 대규모 기술 장애는 '필요했고' '의도적'이었다고 밝혀",
+      "summary_ko": "TechCrunch 입수 내부 영상서 보안 위협 언급, 사이버 공격 여부는 확인 안 해",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-08T10:43:08+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50803268",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-08T10:43:08+09:00"
+    },
+    {
+      "id": "bde8a5471908c202",
+      "title_ko": "Zoom 자체 비디오 코덱에서 제로데이 RCE 발견",
+      "summary_ko": "자체 H.264 디코더의 미패치 버퍼 오버플로, Zoom은 Informative로 종결",
+      "url": "https://mrbruh.com/zoom/",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-08T10:32:55+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50803168",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "5cb822aa21a5461e",
+          "title_ko": "Zoom 자체 비디오 코덱에서 제로데이 RCE 찾기",
+          "url": "https://news.hada.io/topic?id=38598",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-12-08T10:32:55+09:00"
+    },
+    {
+      "id": "58b934a41ffdc688",
+      "title_ko": "Hub의 양자 내성 SSH",
+      "summary_ko": "Hugging Face Hub에 포스트 양자 암호 기반 SSH 적용",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "huggingface",
+      "source_name": "Hugging Face 블로그",
+      "published_at": "2026-12-08T09:00:00+09:00",
+      "discussion_url": null,
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [],
+      "ref_time": "2026-12-08T09:00:00+09:00"
+    },
+    {
+      "id": "80c9984d92315693",
+      "title_ko": "Linux 커널 4.11 이후 비특권 사용자가 TCP 포트 탈취 가능",
+      "summary_ko": "일반 계정이 TCP 포트를 가로챌 수 있는 커널 결함 분석 공개",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "source": "hn-front",
+      "source_name": "Hacker News 1면",
+      "published_at": "2026-12-08T06:06:26+09:00",
+      "discussion_url": "https://news.ycombinator.com/item?id=50800677",
+      "reminder": false,
+      "first_posted_at": null,
+      "related": [
+        {
+          "id": "8cb2c6d73e49e45e",
+          "title_ko": "Linux 커널 4.11부터 비특권 사용자가 TCP 포트를 가로챌 수 있는 취약점",
+          "url": "https://news.hada.io/topic?id=38562",
+          "source_name": "GeekNews"
+        }
+      ],
+      "ref_time": "2026-12-08T06:06:26+09:00"
+    }
+  ]
+}
