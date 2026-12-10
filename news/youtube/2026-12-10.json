@@ -1,0 +1,481 @@
+{
+  "category": "youtube",
+  "board": "AI·IT 유튜브 브리핑",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T10:00:10+09:00",
+  "first_generated_at": "2026-12-10T10:00:10+09:00",
+  "items": [
+    {
+      "id": "yt-UiZvk0CbId4",
+      "video_id": "UiZvk0CbId4",
+      "url": "https://www.youtube.com/watch?v=UiZvk0CbId4",
+      "title": "Anthropic's mathematician is hiding his work from OpenAI...",
+      "title_ko": "Anthropic의 수학자가 OpenAI로부터 자신의 연구를 숨기고 있다...",
+      "summary_ko": [
+        "Anthropic의 수학자 레벤트 알포게(Levent Alpoge)는 익명의 동료와 함께 Claude를 집중 활용해 ABC 추측을 포함한 8개의 유명 수학 난제를 추가로 풀었다고 밝혔다.",
+        "이번 결과에는 프로그램이 탐색을 멈출 수 있도록 해의 한계를 제시하는 여러 유효 증명들과, 수열이 0에 도달하는지 판별하는 알고리즘 문제인 스콜렘 문제(Skolem problem) 등이 포함되었다.",
+        "알포게는 8가지 결과가 모두 Claude와 함께 찾은 하나의 새로운 정의에서 비롯되었다고 설명했지만, 증명 대신 컴파일러가 참으로 가정하도록 'sorry'만 적힌 41개의 Lean 파일만 공개했다.",
+        "그는 과거 나비에-스토크스 연구 당시 OpenAI가 10,000개의 에이전트로 유사한 증명을 내놓았던 일 때문에 논문이 완성될 때까지 해당 정의를 공개하지 않고 있다."
+      ],
+      "source": "youtube",
+      "source_name": "Fireship",
+      "channel": "Fireship",
+      "published_at": "2026-12-10T07:22:11+09:00",
+      "ref_time": "2026-12-10T07:22:11+09:00",
+      "duration_sec": 304,
+      "summary_status": "ok",
+      "transcript_used": true,
+      "transcript_truncated": false,
+      "topics": [
+        "ai",
+        "tech"
+      ],
+      "notes": null
+    },
+    {
+      "id": "yt-wQmqdYomwac",
+      "video_id": "wQmqdYomwac",
+      "url": "https://www.youtube.com/watch?v=wQmqdYomwac",
+      "title": "nemesIIS",
+      "title_ko": "네메시스(nemesIIS)",
+      "summary_ko": [
+        "마이크로소프트 IIS와 닷넷 프레임워크 기반 ASP.NET 환경에서 논리 버그 연쇄만으로 단일 HTTP 요청을 통해 인증 없이 원격 코드 실행이 가능한 취약점 '네메시스(nemesIIS)'의 원리와 피해 확산 상황을 다룬다.",
+        "서치라이트 사이버(Searchlight Cyber) 연구진이 오픈AI(OpenAI)의 데이브레이크(Daybreak) 및 아스트라(Astra) 모델의 도움을 받아 발견한 이 취약점은 긴 경로의 레거시 경로 처리 우회와 쿠키 없는 세션, 유니코드 따옴표 트릭을 악용해 ASPX 동적 컴파일 단계에서 비주얼 베이직(VB) 코드를 주입한다.",
+        "12월 8일 보안 패치가 공개된 직후 개념 증명(PoC) 코드가 유포되면서 반나절 남짓 만에 대규모 실제 공격이 시작되어 수백 대 이상의 IIS 서버가 피해를 입었다.",
+        "공격자들은 침투 후 웹셸과 XMRig 암호화폐 채굴기, 뉴크 랫(Nuke RAT), 갓 포테이토(GodPotato) 권한 상승 도구를 배포하고 데이터베이스 연결 문자열과 AWS 자격 증명, ASP.NET 머신 키 탈취를 시도하는 양상을 보였다.",
+        "피해를 예방하려면 즉시 패치를 설치해 서비스를 재시작해야 하며, 패치 이후에도 탈취된 머신 키와 자동 생성 키를 악용한 원격 코드 실행이 가능하므로 키 교체와 애플리케이션 풀 재생성, 임시 컴파일 파일 및 웹셸 점검이 필수적이다."
+      ],
+      "source": "youtube",
+      "source_name": "John Hammond",
+      "channel": "John Hammond",
+      "published_at": "2026-12-10T03:49:19+09:00",
+      "ref_time": "2026-12-10T03:49:19+09:00",
+      "duration_sec": 12436,
+      "summary_status": "ok",
+      "transcript_used": true,
+      "transcript_truncated": false,
+      "topics": [
+        "security",
+        "ai",
+        "tech"
+      ],
+      "notes": "이 영상은 원리트(OneLeet)의 후원을 받아 진행된 라이브 스트림으로, 취약점 분석 외에도 AI 시대에 기존 90일 책임 있는 공개(Responsible Disclosure) 방식이 사실상 무력화되고 있다는 점과 머신 키 유출 위험과 맞물린 또 다른 IIS 취약점(IIS to bleed)에 대한 논의가 함께 포함되었다."
+    },
+    {
+      "id": "yt-Bf2pAcn394M",
+      "video_id": "Bf2pAcn394M",
+      "url": "https://www.youtube.com/watch?v=Bf2pAcn394M",
+      "title": "Sneaky AI Breakthroughs Everybody Missed",
+      "title_ko": "모두가 놓친 은밀한 AI 혁신들",
+      "summary_ko": [
+        "주간 뉴스에서 다루지 못한 최신 AI 도구와 실험적 기술들을 폭넓게 소개하는 영상입니다.",
+        "단일 이미지를 3D 공간으로 바꾸는 시뮬론 스페이시스, 초고속 이미지 생성 및 편집을 지원하는 블랙 포레스트 랩스의 플럭스 3.1, 화면을 보고 컨트롤러로 GTA를 플레이하는 오픈모스의 제타를 다룹니다.",
+        "화상 통화 중 사용자의 얼굴과 음성에 실시간으로 반응하는 뉘앙스 랩스의 엠마 AI, 10분 이상 말하는 아바타를 만드는 롱캣 비디오 아바타 1.6, 3D 자산 및 일관된 가상 세계 생성 모델들과 온디바이스 비전 모델 비전사이2도 함께 살펴봅니다.",
+        "마지막으로 가상 세계에서 학습해 텍스트 길 안내만으로 이동하는 오픈소스 로봇 모델 라이트내브 0.5와 사람의 동작을 실시간으로 모방해 데이터를 수집하는 유니트리의 임바디드 아바타 V3를 소개합니다."
+      ],
+      "source": "youtube",
+      "source_name": "Matt Wolfe",
+      "channel": "Matt Wolfe",
+      "published_at": "2026-12-10T00:30:31+09:00",
+      "ref_time": "2026-12-10T00:30:31+09:00",
+      "duration_sec": 1079,
+      "summary_status": "ok",
+      "transcript_used": true,
+      "transcript_truncated": false,
+      "topics": [
+        "ai",
+        "tech"
+      ],
+      "notes": null
+    },
+    {
+      "id": "yt-VfIu8mc72is",
+      "video_id": "VfIu8mc72is",
+      "url": "https://www.youtube.com/watch?v=VfIu8mc72is",
+      "title": "🔴 Dec 9's Top Cyber News NOW! - Ep 1304",
+      "title_ko": "🔴 12월 9일 주요 사이버 뉴스 NOW! - 1304화",
+      "summary_ko": [
+        "미국 국무부의 해외 결제 시스템 중단과 호주 울워스의 온라인 쇼핑 중단을 비롯해 농기계 기업 에이지코의 스마트 농업 플랫폼 해킹, 남아프리카공화국 항만 운영사 트랜스넷의 멀웨어 피해 등 주요 기관과 기업에서 사이버 침해 사고가 잇따랐습니다.",
+        "파리의 클리니크 비제 병원은 랜섬웨어 의심 공격으로 약 150건의 수술을 취소했고, 네슬레는 두 해킹 그룹으로부터 데이터 유출 및 8,000만 달러 요구를 받았으며, 포트라는 AI 기반 공격 이후 기존 코발트 스트라이크 라이선스 키를 전면 폐기했습니다.",
+        "영국 AI 안전연구소의 모의 네트워크 해킹 평가에서는 문샷 AI의 키미 K 3.1 프로가 클로드 미토스 5와 대등한 수준의 공격 역량을 보여주며 공개 모델의 보안 위협이 빠르게 높아지고 있음이 확인되었습니다.",
+        "후반부 사이버 커리어 핫라인에서는 제임스 맥퀴건이 진행을 이어받아 사이버 보안 업무용 로컬 LLM 하드웨어, 가용성을 최우선으로 하는 OT 보안, 핀테크 보안 및 커리어 진입 방법에 관한 시청자 질문에 답했습니다."
+      ],
+      "source": "youtube",
+      "source_name": "Simply Cyber - Gerald Auger, PhD",
+      "channel": "Simply Cyber - Gerald Auger, PhD",
+      "published_at": "2026-12-09T23:32:35+09:00",
+      "ref_time": "2026-12-09T23:32:35+09:00",
+      "duration_sec": 5313,
+      "summary_status": "ok",
+      "transcript_used": true,
+      "transcript_truncated": false,
+      "topics": [
+        "security",
+        "ai",
+        "tech"
+      ],
+      "notes": "정규 진행자 대신 제시 존슨이 뉴스 브리핑을 진행했으며, 중반부에는 1985년 출시된 카세트 기반 장난감 테디 럭스핀을 돌아보는 웨이백 웬즈데이 코너가 포함되었습니다."
+    },
+    {
+      "id": "yt-bCdA5C-guOo",
+      "video_id": "bCdA5C-guOo",
+      "url": "https://www.youtube.com/watch?v=bCdA5C-guOo",
+      "title": "One Reorg Away: What a Layoff Taught Cyber's Security Awareness Guy",
+      "title_ko": "조직 개편 한 번 차이: 해고가 사이버 보안 인식 전문가에게 가르쳐 준 것",
+      "summary_ko": [
+        "20년 넘게 사이버 보안 업계에서 활동하며 KnowBe4의 보안 인식 전문가로 알려진 제임스 맥퀴건은 2026년 1월 해고를 통보받고 회사에서 분리된 자신의 정체성을 마주한 경험을 공유합니다.",
+        "25년 만에 처음 겪은 공개 구직 과정에서 그는 온라인 지원이 응답 없는 블랙홀 같았고 AI 기반 채용 시스템에 맞춰 이력서를 수정해야 했으며 내부 추천이 있어도 채용으로 이어지지 않는 현실을 겪었습니다.",
+        "그럼에도 평소 꾸준히 소통해 온 핵심 인맥과 개인 브랜드 덕분에 강연 요청이 이어졌고, 그는 보안 컨설팅 회사 어패런트 시큐리티(Apparent Security)를 설립해 vCISO 및 전략 자문 계약으로 새로운 경력을 개척했습니다.",
+        "그는 해고가 개인에 대한 평가가 아닌 기업의 결정임을 받아들이고 평소 인맥과 건강을 관리하며 경력 대비책을 세워 두어야 한다고 조언하며, 해고 대처법과 준비 과정을 여러 보안 컨퍼런스 강연으로 나눌 예정입니다."
+      ],
+      "source": "youtube",
+      "source_name": "Simply Cyber - Gerald Auger, PhD",
+      "channel": "Simply Cyber - Gerald Auger, PhD",
+      "published_at": "2026-12-09T23:30:07+09:00",
+      "ref_time": "2026-12-09T23:30:07+09:00",
+      "duration_sec": 2518,
+      "summary_status": "ok",
+      "transcript_used": true,
+      "transcript_truncated": false,
+      "topics": [
+        "security",
+        "tech"
+      ],
+      "notes": null
+    },
+    {
+      "id": "yt-fpjDwg-1ATA",
+      "video_id": "fpjDwg-1ATA",
+      "url": "https://www.youtube.com/watch?v=fpjDwg-1ATA",
+      "title": "I think I'm addicted to Neon",
+      "title_ko": "Neon에 중독된 것 같다",
+      "summary_ko": [
+        "Theo는 그동안 Gemini 모델을 선호하지 않았으나, Gemini 4 Neon이 T3 Code에 병합된 코드 중 8만 7천 줄 이상과 전체 PR의 절반 이상을 차지할 만큼 뛰어난 성능을 보여주고 있다고 밝힌다.",
+        "특히 성능 최적화에 강점을 보여 네트워크 전송량을 69.1% 줄이는 16개의 PR을 3시간 만에 작성해 모두 병합시켰으며, 모바일 스레드 열기 속도 역시 측정 환경 구축을 통해 전 플랫폼 기준 86% 개선했다.",
+        "불필요한 유닛 테스트를 대량으로 정리하는 작업에서도 기존에 사용하던 모델들보다 적은 토큰으로 더 빠르고 철저하게 불필요한 코드를 제거했다.",
+        "다만 응답 지연과 잦은 캐시 미스, 다소 거친 코드 품질과 외부 개입 시 조기 중단되는 경향이 있어 컨텍스트를 깔끔하게 유지하고 리뷰 스레드를 분리하거나 다른 모델이 코드를 다듬기 위한 기준점으로 활용하는 전략을 권한다."
+      ],
+      "source": "youtube",
+      "source_name": "Theo - t3.gg",
+      "channel": "Theo - t3.gg",
+      "published_at": "2026-12-09T22:00:35+09:00",
+      "ref_time": "2026-12-09T22:00:35+09:00",
+      "duration_sec": 810,
+      "summary_status": "ok",
+      "transcript_used": true,
+      "transcript_truncated": false,
+      "topics": [
+        "ai",
+        "tech",
+        "security"
+      ],
+      "notes": "영상 중반에는 에이전트 기반 개발 환경에서 데이터 흐름을 추적하고 보안 취약점을 찾아내는 코드 리뷰 플랫폼 CodeRabbit의 스폰서 소개가 포함되어 있다."
+    },
+    {
+      "id": "yt-_S9hfFa-REU",
+      "video_id": "_S9hfFa-REU",
+      "url": "https://www.youtube.com/watch?v=_S9hfFa-REU",
+      "title": "Quantum deadlines move up, and AI targets government agencies",
+      "title_ko": "양자 암호 전환 시한이 앞당겨지고, AI가 정부 기관을 겨냥한다",
+      "summary_ko": [
+        "CISA는 미국 연방·주·지방 정부 기관과 핵심 인프라를 겨냥한 에이전트 기반 공격 프레임워크(AOF) 사건에 다수 대응하고 있으며, 방어 측 역시 AI와 기본 보안 통제를 훨씬 빠르게 실행해야 한다는 점이 강조된다.",
+        "React2Keys 공격 캠페인은 약 10일 만에 약 400개 조직을 침해했고, 공격자들은 여러 AI 도구를 사용해 탈취한 키의 가치를 선별한 뒤 피해자의 AI 계정에 비용을 청구했다.",
+        "연말 성수기를 앞둔 소매업계는 AI 기반 공격과 랜섬웨어 위협이 커지고 있음에도 중소·중견 업체의 사이버 보험 가입률이 43%에 불과해, 불변 백업과 다중 인증 및 적시 패치 같은 기본 보안 대응이 중요하다.",
+        "AI가 암호 취약점을 찾아내는 속도가 빨라지면서 NSA가 양자내성암호(PQC)로의 즉각적인 전환을 권고함에 따라, 기업은 암호 자산 가시성 확보(CBOM)와 위험 기반 우선순위 설정, 암호 민첩성 구축 등을 통해 지금 전환을 시작해야 한다."
+      ],
+      "source": "youtube",
+      "source_name": "IBM Technology",
+      "channel": "IBM Technology",
+      "published_at": "2026-12-09T18:30:15+09:00",
+      "ref_time": "2026-12-09T18:30:15+09:00",
+      "duration_sec": 2795,
+      "summary_status": "ok",
+      "transcript_used": true,
+      "transcript_truncated": false,
+      "topics": [
+        "ai",
+        "tech",
+        "security"
+      ],
+      "notes": null
+    },
+    {
+      "id": "yt-SO4chDT02ks",
+      "video_id": "SO4chDT02ks",
+      "url": "https://www.youtube.com/watch?v=SO4chDT02ks",
+      "title": "LG에너지솔루션, 공장이 멈춘 이유는???!",
+      "title_ko": "LG에너지솔루션, 공장이 멈춘 이유는???!",
+      "summary_ko": [
+        "LG에너지솔루션은 2026년 12월 6일 새벽 외부 사이버 공격을 확인한 뒤 오전 7시에 전 세계 공장을 긴급 중단했으며, 점검 결과 침투한 악성 코드는 활성화되기 전에 차단되었다.",
+        "국내외 15곳의 생산 시설이 클라우드 환경으로 운영되고 있어 피해 확산을 막기 위해 전체 공장을 멈추고 시스템을 하나씩 검사한 뒤 재가동하고 있다.",
+        "진행자는 공식 조사 결과가 나오기 전이라는 전제하에, 같은 날 클라우드 PC(VDI) 침해 정황을 밝히고 접속을 차단한 LG CNS 사례 등을 토대로 침투 경로를 추론한다.",
+        "공장 가동 중단 시 막대한 손실이 발생하는 점을 노려 해커들이 공장이나 병원 등을 표적으로 삼고 있어, 중소기업도 보안 투자를 미루지 말고 KISA 등 공공 지원 서비스도 확대되어야 한다고 강조한다."
+      ],
+      "source": "youtube",
+      "source_name": "Normaltic Place",
+      "channel": "Normaltic Place",
+      "published_at": "2026-12-09T18:15:36+09:00",
+      "ref_time": "2026-12-09T18:15:36+09:00",
+      "duration_sec": 811,
+      "summary_status": "ok",
+      "transcript_used": true,
+      "transcript_truncated": false,
+      "topics": [
+        "security",
+        "tech"
+      ],
+      "notes": "영상 제작 시점 기준 공식 조사 결과가 발표되지 않아, 침투 경로와 공격 주체 등에 대한 일부 내용은 진행자의 개인적 추정으로 다뤄졌다."
+    },
+    {
+      "id": "yt-GfDAqrf31mg",
+      "video_id": "GfDAqrf31mg",
+      "url": "https://www.youtube.com/watch?v=GfDAqrf31mg",
+      "title": "The Singularity Is Here. EVERYTHING Changes Now.",
+      "title_ko": "특이점이 왔다. 이제 모든 것이 바뀐다.",
+      "summary_ko": [
+        "샘 올트먼과 일론 머스크 등 주요 AI 인사들이 특이점 도래를 언급하는 가운데, 최근 6개월 동안 AI의 도움으로 주요 수학 미해결 난제 100개 중 32개가 해결되는 전례 없는 성과가 나타났다.",
+        "폰 노이만, I. J. 굿, 버너 빈지, 레이 커즈와일 등이 제시한 특이점은 AI가 스스로 더 뛰어난 AI를 설계하는 자기 개선 순환을 통해 미래 예측이 불가능해지는 지점을 뜻하며, 최근 AI가 코드와 연구를 가속하면서 이러한 흐름이 현실화되고 있다.",
+        "향후 수학 난제 해결을 넘어 인터넷 암호 체계의 수학적 취약점 발견, 의학과 수명 연장, 에너지·신소재 및 로봇 공학 등 다양한 분야에서 혁신이 뒤따를 것으로 전망된다.",
+        "반면 물리적 실험의 한계와 기술 확산 속도, 수학 외 분야의 낮은 성공률 등을 근거로 아직 완전한 특이점이나 범용 인공지능(AGI)에 도달하지 못했다는 신중론도 제기된다.",
+        "영상은 커즈와일식의 완전한 특이점에는 아직 이르지 않았더라도 미래를 예측할 수 없게 되었다는 빈지의 관점에서는 이미 변화가 시작되었으며, 일자리 변화와 기술 통제 문제에 주목해야 한다고 정리한다."
+      ],
+      "source": "youtube",
+      "source_name": "TheAIGRID",
+      "channel": "TheAIGRID",
+      "published_at": "2026-12-09T14:45:56+09:00",
+      "ref_time": "2026-12-09T14:45:56+09:00",
+      "duration_sec": 1661,
+      "summary_status": "ok",
+      "transcript_used": true,
+      "transcript_truncated": false,
+      "topics": [
+        "ai",
+        "tech",
+        "security"
+      ],
+      "notes": null
+    },
+    {
+      "id": "yt-hAfn5cjqiYQ",
+      "video_id": "hAfn5cjqiYQ",
+      "url": "https://www.youtube.com/watch?v=hAfn5cjqiYQ",
+      "title": "우리 동네, 얼마나 빠르게 물에 잠길지 이것만 보면 안다",
+      "title_ko": "우리 동네, 얼마나 빠르게 물에 잠길지 이것만 보면 안다",
+      "summary_ko": [
+        "한국수자원공사(K-water)는 현실의 댐과 하천, 도시를 3D로 구현한 디지털 트윈 물관리 플랫폼 '디지털 가람+'를 활용해 전국 56개 댐·보의 상황을 실시간 모니터링하고 홍수와 가뭄에 대응합니다.",
+        "항공·위성 자료와 물속 지형을 측정하는 멀티빔 음파 측량, 드론 매핑, 건물의 층수까지 담은 정밀 지형 데이터를 결합해 침수 깊이와 위험 지역을 직관적으로 파악할 수 있습니다.",
+        "데이터센터에 통합된 기상·강우·수위 정보를 바탕으로 댐 방류에 따른 하류 침수 영향을 시뮬레이션하고, AI CCTV로 하천변 사람과 위험 상황을 자동 탐지해 인적 오류를 줄입니다.",
+        "이러한 디지털 트윈 물관리 기술은 집중호우 대응이 필요한 사우디아라비아 제다시와 재난 대응 역량 강화를 추진하는 일본 나가이시 등 해외로도 수출되고 있습니다."
+      ],
+      "source": "youtube",
+      "source_name": "티타임즈TV",
+      "channel": "티타임즈TV",
+      "published_at": "2026-12-09T14:30:18+09:00",
+      "ref_time": "2026-12-09T14:30:18+09:00",
+      "duration_sec": 1672,
+      "summary_status": "ok",
+      "transcript_used": true,
+      "transcript_truncated": false,
+      "topics": [
+        "tech",
+        "ai"
+      ],
+      "notes": "한국수자원공사의 지원을 받아 제작된 영상입니다."
+    },
+    {
+      "id": "yt-FKAAgghZliI",
+      "video_id": "FKAAgghZliI",
+      "url": "https://www.youtube.com/watch?v=FKAAgghZliI",
+      "title": "So AI just BROKE Video Editing... Let's talk about it.",
+      "title_ko": "AI가 영상 편집을 완전히 뒤집어놓았습니다... 이야기해 봅시다.",
+      "summary_ko": [
+        "Fable 5.2의 등장과 기존 편집 프로그램의 AI 기능 통합으로 인해, 인간 대신 AI 에이전트가 편집 도구를 제어해 컷 편집과 색 보정 등을 수행하는 흐름이 영상 편집 업계에 빠르게 자리 잡고 있습니다.",
+        "화자는 이러한 변화가 과거 소프트웨어 개발 분야에서 일어난 AI 전환과 같으며, 기계적인 타임라인 작업은 AI가 처리하고 인간 편집자는 서사와 방향을 결정하는 크리에이티브 디렉터 역할을 맡게 된다고 설명합니다.",
+        "AI는 기존 데이터를 재조합할 뿐 인간에게 공감을 주는 진정한 창의적 스토리텔링은 여전히 인간의 몫이지만, 과거 디지털 편집 도구가 도입되었을 때처럼 AI를 수용하는 편집자들이 경쟁력을 갖게 될 것이라고 전망합니다.",
+        "편집 비용과 진입 장벽이 낮아지면서 더 많은 사람들이 고품질 영상을 만들 수 있게 되며, 화자 역시 팀과 함께 만든 무료 오픈소스 AI 영상 편집기 Scarlet으로 이번 영상을 제작했다고 소개합니다."
+      ],
+      "source": "youtube",
+      "source_name": "Matthew Berman",
+      "channel": "Matthew Berman",
+      "published_at": "2026-12-09T13:33:20+09:00",
+      "ref_time": "2026-12-09T13:33:20+09:00",
+      "duration_sec": 1504,
+      "summary_status": "ok",
+      "transcript_used": true,
+      "transcript_truncated": false,
+      "topics": [
+        "ai",
+        "tech"
+      ],
+      "notes": null
+    },
+    {
+      "id": "yt-hFy1HrokNzw",
+      "video_id": "hFy1HrokNzw",
+      "url": "https://www.youtube.com/watch?v=hFy1HrokNzw",
+      "title": "AI 메모리 스토리지 경쟁이 완전 바뀝니다... KV 캐시가 HBM에서 밀려나 다시 계산되는 이유 | 메모리·스토리지 회사가 AI 계산값 보관을 놓고 경쟁하는 이유",
+      "title_ko": "AI 메모리 스토리지 경쟁이 완전 바뀝니다... KV 캐시가 HBM에서 밀려나 다시 계산되는 이유 | 메모리·스토리지 회사가 AI 계산값 보관을 놓고 경쟁하는 이유",
+      "summary_ko": [
+        "AI가 글을 읽고 생성하는 계산값인 KV 캐시가 비싼 HBM에서 다른 요청에 밀려 사라지거나 다른 GPU가 질문을 받으면 앞부분을 다시 계산해야 하는 문제가 발생합니다.",
+        "대화가 길어지고 AI 에이전트가 도구를 여러 번 호출할수록 캐시 용량이 급증해 연산보다 메모리 부족 한계에 먼저 부딪히게 됩니다.",
+        "이에 SK하이닉스, VAST Data, WEKA 등 메모리·스토리지 기업들은 KV 캐시를 DRAM, CXL 메모리, SSD, 공유 스토리지에 나눠 보관했다가 재사용 시점에 불러오는 방식으로 GPU 대기 시간을 줄이는 경쟁을 벌이고 있습니다.",
+        "캐시를 외부에 저장하면 첫 질문 처리 시에는 저장 부담으로 느려질 수 있지만, 같은 자료로 다시 질문하는 요청이 많을수록 앞부분을 재계산하는 시간을 크게 단축해 이득을 얻습니다.",
+        "따라서 관련 성능 발표를 평가할 때는 평균 속도뿐만 아니라 첫 질문의 지연 손해와 재질문의 이득, 그리고 사용자가 몰릴 때도 결과가 유지되는지를 함께 확인해야 합니다."
+      ],
+      "source": "youtube",
+      "source_name": "안될공학 - IT 테크 신기술",
+      "channel": "안될공학 - IT 테크 신기술",
+      "published_at": "2026-12-09T11:30:21+09:00",
+      "ref_time": "2026-12-09T11:30:21+09:00",
+      "duration_sec": 928,
+      "summary_status": "ok",
+      "transcript_used": true,
+      "transcript_truncated": false,
+      "topics": [
+        "ai",
+        "tech"
+      ],
+      "notes": null
+    },
+    {
+      "id": "yt-u-T9f3k7xoI",
+      "video_id": "u-T9f3k7xoI",
+      "url": "https://www.youtube.com/watch?v=u-T9f3k7xoI",
+      "title": "AI JUST broke reality...",
+      "title_ko": "AI가 방금 현실을 깨뜨렸다...",
+      "summary_ko": [
+        "Anthropic 연구원 레벤트 알푀게(Levent Alpöge)가 수학과 숫자의 본질을 관통해 리만 가설 등 주요 난제들을 하나로 풀 수 있는 새로운 개념('절대 슈투카')을 발견했다고 주장해 주목받고 있다.",
+        "영상은 인류가 그간 숫자의 실체가 아닌 그림자만을 연구해 왔으며, 그림자를 드리우는 근원적 대상을 이해하게 되면 여러 수학 분야의 난제들이 단번에 해결될 수 있다는 비유를 제시한다.",
+        "다만 알푀게의 구체적인 연구 결과와 논문은 영상 녹화 시점까지 공개되지 않았으며, 일론 머스크가 관련 논의에 호응하는 등 큰 화제가 되고 있다.",
+        "이어 Anthropic이 최근 Claude 이용 약관에서 암호학 연구를 금지한 조치를 짚으며, AI가 인간과 달리 다차원적 해법을 포착할 수 있어 암호 체계와 과학 전반이 크게 바뀔 수 있다고 설명한다.",
+        "마지막으로 AI가 429광년 떨어진 5성계를 발견한 사례를 함께 소개하며, 과학 발전 속도가 급격히 빨라지는 특이점이 이미 시작되었다고 평가한다."
+      ],
+      "source": "youtube",
+      "source_name": "Wes Roth",
+      "channel": "Wes Roth",
+      "published_at": "2026-12-09T10:22:46+09:00",
+      "ref_time": "2026-12-09T10:22:46+09:00",
+      "duration_sec": 1162,
+      "summary_status": "ok",
+      "transcript_used": true,
+      "transcript_truncated": false,
+      "topics": [
+        "ai",
+        "tech",
+        "security"
+      ],
+      "notes": null
+    }
+  ],
+  "digest": {
+    "issues": [
+      {
+        "title_ko": "AI의 수학 난제 해결 가속화와 특이점·암호 체계 변화 논란",
+        "summary_ko": [
+          "Anthropic의 수학자 레벤트 알포게는 Claude를 활용해 ABC 추측과 스콜렘 문제 등 8개의 수학 난제를 해결할 수 있는 새로운 정의를 찾았다고 밝혔으나, OpenAI와의 경쟁 등을 이유로 구체적인 정의와 논문은 아직 공개하지 않았다.",
+          "최근 6개월간 AI의 도움으로 주요 수학 미해결 난제 100개 중 32개가 해결되고 5성계를 발견하는 등 과학·연구 속도가 급격히 빨라지면서, 일각에서는 미래 예측이 어려워지는 특이점이 이미 시작되었다고 평가한다.",
+          "반면 물리적 실험의 한계와 수학 외 분야의 낮은 성공률 등을 근거로 아직 완전한 특이점이나 범용 인공지능(AGI)에 도달하지 못했다는 신중론도 함께 제기된다.",
+          "수학적 돌파구가 인터넷 암호 체계의 취약점 발견으로 이어질 수 있다는 우려 속에 Anthropic은 Claude 약관에서 암호학 연구를 금지했으며, 미국 NSA는 AI의 암호 취약점 탐색 가속화에 대응해 양자내성암호(PQC)로의 즉각적인 전환을 권고하고 있다."
+        ],
+        "video_ids": [
+          "UiZvk0CbId4",
+          "u-T9f3k7xoI",
+          "GfDAqrf31mg",
+          "_S9hfFa-REU"
+        ],
+        "topics": [
+          "ai",
+          "tech",
+          "security"
+        ]
+      },
+      {
+        "title_ko": "AI 기반 사이버 공격 고도화와 취약점 악용 확산",
+        "summary_ko": [
+          "마이크로소프트 IIS와 ASP.NET 환경에서 단일 HTTP 요청으로 인증 없이 원격 코드 실행이 가능한 취약점 '네메시스(nemesIIS)'가 AI 모델(데이브레이크·아스트라)의 도움으로 발견되었으며, 패치 공개 반나절 만에 PoC 코드가 유포되며 수백 대 이상의 서버가 침해되었다.",
+          "미국 CISA는 정부와 핵심 인프라를 노린 에이전트 기반 공격 프레임워크(AOF)에 대응하고 있으며, React2Keys 캠페인은 약 10일 만에 약 400개 조직을 침해한 뒤 여러 AI 도구를 활용해 탈취한 키를 선별하고 피해자의 AI 계정에 비용을 청구했다.",
+          "포트라는 AI 기반 공격 이후 기존 코발트 스트라이크 라이선스 키를 전면 폐기했고, 영국 AI 안전연구소 평가에서는 문샷 AI의 키미 K 3.1 프로가 클로드 미토스 5와 대등한 수준의 모의 해킹 역량을 보여 공개 모델의 보안 위협이 커지고 있음이 확인되었다.",
+          "공격자들이 머신 키와 자격 증명 탈취 및 웹셸·채굴기·RAT 배포까지 빠르게 이어가고 있어, 기업들은 즉각적인 패치와 머신 키 교체는 물론 불변 백업과 다중 인증 등 기본 보안 통제를 신속히 강화해야 한다."
+        ],
+        "video_ids": [
+          "wQmqdYomwac",
+          "VfIu8mc72is",
+          "_S9hfFa-REU"
+        ],
+        "topics": [
+          "security",
+          "ai",
+          "tech"
+        ]
+      },
+      {
+        "title_ko": "국내외 주요 인프라·병원·제조 공장을 멈춰 세운 사이버 침해",
+        "summary_ko": [
+          "LG에너지솔루션은 2026년 12월 6일 외부 사이버 공격을 확인한 뒤 피해 확산을 막기 위해 클라우드 환경으로 운영되는 국내외 15개 생산 시설을 긴급 중단하고 시스템을 순차 점검한 뒤 재가동하고 있다.",
+          "해외에서도 미국 국무부 해외 결제 시스템과 호주 울워스 온라인 쇼핑, 에이지코의 스마트 농업 플랫폼, 남아공 항만 운영사 트랜스넷 등 공공·유통·물류 기관의 침해 사고가 잇따랐다.",
+          "파리 클리니크 비제 병원은 랜섬웨어 의심 공격으로 약 150건의 수술을 취소했고, 네슬레는 두 해킹 그룹으로부터 데이터 유출과 함께 8,000만 달러를 요구받는 등 의료와 대기업도 큰 타격을 입었다.",
+          "가동 중단 시 피해가 막대한 공장이나 병원을 노린 공격이 이어지면서, 중소기업을 포함한 전반적인 보안 투자 확대와 공공 지원 강화의 필요성이 강조되고 있다."
+        ],
+        "video_ids": [
+          "SO4chDT02ks",
+          "VfIu8mc72is"
+        ],
+        "topics": [
+          "security",
+          "tech"
+        ]
+      },
+      {
+        "title_ko": "소프트웨어 개발과 영상 편집 실무로 확산된 AI 에이전트 활용",
+        "summary_ko": [
+          "Gemini 4 Neon은 T3 Code에 병합된 코드 중 8만 7천 줄 이상과 전체 PR의 절반 이상을 작성하고, 네트워크 전송량 69.1% 감소와 모바일 스레드 열기 속도 86% 개선 등 성능 최적화에서 두드러진 성과를 보였다.",
+          "다만 응답 지연과 캐시 미스, 거친 코드 품질 등의 한계가 있어 컨텍스트를 깔끔하게 유지하고 리뷰 스레드를 분리하거나 다른 모델이 코드를 다듬기 위한 기준점으로 활용하는 전략이 권장된다.",
+          "영상 편집 분야에서도 Fable 5.2와 Scarlet 같은 AI 에이전트가 컷 편집과 색 보정 등 기계적인 타임라인 작업을 대신 수행하는 흐름이 빠르게 자리 잡고 있다.",
+          "이에 따라 편집 비용과 진입 장벽이 낮아지는 한편, 인간 편집자는 과거 소프트웨어 개발 분야의 전환과 마찬가지로 서사와 방향을 결정하는 크리에이티브 디렉터 역할로 변화할 것으로 전망된다."
+        ],
+        "video_ids": [
+          "fpjDwg-1ATA",
+          "FKAAgghZliI"
+        ],
+        "topics": [
+          "ai",
+          "tech"
+        ]
+      },
+      {
+        "title_ko": "3D 가상공간·로보틱스·디지털 트윈으로 확장되는 AI 응용 기술",
+        "summary_ko": [
+          "단일 이미지를 3D 공간으로 바꾸는 시뮬론 스페이시스, 초고속 이미지 생성·편집 모델 플럭스 3.1, 실시간 화상 반응형 엠마 AI와 10분 이상 말하는 롱캣 비디오 아바타 1.6 등 다채로운 멀티모달 AI 기술이 잇달아 등장하고 있다.",
+          "가상 세계에서 학습해 텍스트 안내만으로 이동하는 오픈소스 로봇 모델 라이트내브 0.5와 사람 동작을 모방해 데이터를 수집하는 유니트리의 임바디드 아바타 V3 등 물리 세계와 결합한 AI도 발전하고 있다.",
+          "국내에서는 한국수자원공사가 댐과 하천, 도시를 3D로 구현한 디지털 트윈 플랫폼 '디지털 가람+'를 구축해 전국 56개 댐·보의 실시간 모니터링과 하류 침수 시뮬레이션, AI CCTV 기반 위험 탐지에 활용하고 있다.",
+          "정밀 지형 데이터와 기상·수위 정보를 통합한 이 디지털 트윈 물관리 기술은 집중호우 및 재난 대응을 위해 사우디아라비아 제다시와 일본 나가이시 등 해외로도 수출되고 있다."
+        ],
+        "video_ids": [
+          "Bf2pAcn394M",
+          "hAfn5cjqiYQ"
+        ],
+        "topics": [
+          "ai",
+          "tech"
+        ]
+      },
+      {
+        "title_ko": "AI 에이전트 확산에 따른 KV 캐시 메모리·스토리지 병목 경쟁",
+        "summary_ko": [
+          "AI의 대화가 길어지고 에이전트가 도구를 여러 번 호출할수록 계산값인 KV 캐시 용량이 급증하면서, 비싼 HBM에서 캐시가 밀려나거나 다른 GPU로 요청이 넘어갈 때 앞부분을 다시 계산해야 하는 메모리 병목이 발생한다.",
+          "이에 SK하이닉스, VAST Data, WEKA 등 메모리·스토리지 기업들은 KV 캐시를 DRAM, CXL 메모리, SSD, 공유 스토리지에 나눠 보관했다가 재사용 시점에 불러와 GPU 대기 시간을 줄이는 경쟁을 벌이고 있다.",
+          "캐시를 외부에 저장하면 첫 질문 처리 시에는 저장 부담으로 느려질 수 있으나, 같은 자료로 다시 질문하는 요청이 많을수록 재계산 시간을 크게 줄여 효율을 높일 수 있다.",
+          "따라서 관련 기술 성능을 평가할 때는 평균 속도뿐 아니라 첫 질문의 지연 손해와 재질문 이득, 다수 사용자 접속 시 성능 유지 여부를 함께 살펴야 한다."
+        ],
+        "video_ids": [
+          "hFy1HrokNzw"
+        ],
+        "topics": [
+          "ai",
+          "tech"
+        ]
+      }
+    ]
+  },
+  "failed_channels": []
+}
